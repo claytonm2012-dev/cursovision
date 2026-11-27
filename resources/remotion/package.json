@@ -1,0 +1,16 @@
+{
+  "name": "vision-motion-titulo",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.tsx",
+    "render": "remotion render index.tsx VisionTitulo out/vision-titulo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.547"
+  }
+}

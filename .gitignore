@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.data/
+playwright-report/
+test-results/
+next-env.d.ts
+*.tsbuildinfo
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*

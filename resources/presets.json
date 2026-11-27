@@ -1,0 +1,7 @@
+{
+  "frameRate": 30,
+  "vertical": {"width": 1080, "height": 1920, "codec": "h264", "pixelFormat": "yuv420p", "crf": 19},
+  "horizontal": {"width": 1920, "height": 1080, "codec": "h264", "pixelFormat": "yuv420p", "crf": 19},
+  "captions": {"family": "Bricolage Grotesque", "size": 76, "color": "#fffaf0", "accent": "#ffd23d", "safeInset": 0.11},
+  "motion": {"entryFrames": 15, "holdFrames": 45, "exitFrames": 10, "ease": [0.22, 1, 0.36, 1]}
+}
