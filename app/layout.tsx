@@ -18,6 +18,9 @@ export default function Layout({children}:{children:React.ReactNode}){
       <Link className="button outline mini" href="/aluno">Área do aluno</Link>
     </div></header>
     <main id="conteudo">{children}</main>
-    <footer><div className="shell footer-inner"><Link href="/" className="logo"><Image src="/brand/symbol.svg" alt="" width={31} height={31}/> VISION CODE ACADEMY</Link><Link href="/privacidade">Privacidade</Link><Link href="/admin">Administração</Link></div></footer>
+    <footer>
+      <div className="shell footer-inner"><Link href="/" className="logo"><Image src="/brand/symbol.svg" alt="" width={31} height={31}/> VISION CODE ACADEMY</Link><Link href="/privacidade">Privacidade</Link><Link href="/admin">Administração</Link></div>
+      <div className="shell footer-verification"><small>Impact-Site-Verification: 6ce1cd06-706d-4db8-9df3-b6c5f7f52539</small></div>
+    </footer>
   </body></html>;
 }

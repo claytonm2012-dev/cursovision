@@ -194,6 +194,7 @@ summary:hover{text-decoration:underline;text-underline-offset:4px}
 footer{background:#080e2c;border-top:1px solid var(--line);padding:28px 0;color:#dde4ff}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .footer-inner img{width:24px;height:24px}
+.footer-verification{margin-top:12px;color:#aeb9df;overflow-wrap:anywhere}
 .panel-page{min-height:76svh;padding:52px 0 85px;background:radial-gradient(ellipse at top,#192564 0%,var(--navy) 62%)}
 .panel-page h1{font-size:clamp(2.7rem,7vw,6rem);line-height:.92;text-wrap:balance;margin-bottom:18px}
 .panel-page h2{font-family:Bricolage,sans-serif;font-size:1.55rem;font-weight:800;letter-spacing:0;margin-bottom:12px}
