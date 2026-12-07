@@ -3,12 +3,13 @@ import { getFirestore,type Firestore,type QuerySnapshot,type Transaction } from 
 import { mkdir,readFile,rename,writeFile } from "node:fs/promises";
 import path from "node:path";
 import { defaultCourse,defaultSite,type Site,type User,type Course,type Order,type Grant,type Progress,type Coupon,type Audit } from "./model";
+import type {Production} from "./muse/production";
 
 type DB={
   site:Site;courses:Course[];users:User[];orders:Order[];grants:Grant[];progress:Progress[];coupons:Coupon[];audit:Audit[];
-  resets:{hash:string;userId:string;until:number}[];limits:Record<string,{count:number;until:number}>;
+  resets:{hash:string;userId:string;until:number}[];limits:Record<string,{count:number;until:number}>;studio:Production[];
 };
-const initial=():DB=>({site:defaultSite,courses:[defaultCourse],users:[],orders:[],grants:[],progress:[],coupons:[],audit:[],resets:[],limits:{}});
+const initial=():DB=>({site:defaultSite,courses:[defaultCourse],users:[],orders:[],grants:[],progress:[],coupons:[],audit:[],resets:[],limits:{},studio:[]});
 export const dataDir=process.env.ACADEMY_DATA_DIR||path.join(process.cwd(),".data");
 const file=path.join(dataDir,"db.json");
 export function firebase(){
@@ -25,10 +26,11 @@ function firestore(){
   if(process.env.VERCEL) throw new Error("Configure o Firestore para usar esta implantação.");
 }
 const tables=["courses","users","orders","grants","progress","coupons","audit","resets"] as const;
-type Table=typeof tables[number];
+type Table=typeof tables[number]|"studio";
 type Entry=Record<string,unknown>;
-type Snapshot=Record<Table,Map<string,Entry>>;
+type Snapshot=Partial<Record<Table,Map<string,Entry>>>;
 const tablePath=(table:Table)=>"academy/data/"+table;
+const selectedTables=(studio:boolean):readonly Table[]=>studio?[...tables,"studio"]:tables;
 function rows(db:DB,table:Table):Map<string,Entry>{
   return new Map(db[table].map(row=>{
     const value=row as Entry;
@@ -37,10 +39,11 @@ function rows(db:DB,table:Table):Map<string,Entry>{
     return [key,value];
   }));
 }
-async function readCloud(db:Firestore,tx?:Transaction){
+async function readCloud(db:Firestore,tx?:Transaction,studio=false){
   const siteRef=db.doc("academy/site");
   const site=await (tx?tx.get(siteRef):siteRef.get());
-  const refs=tables.map(table=>db.collection(tablePath(table)));
+  const active=selectedTables(studio);
+  const refs=active.map(table=>db.collection(tablePath(table)));
   const collections:QuerySnapshot[]=[];
   if(tx){
     for(const ref of refs)collections.push(await tx.get(ref));
@@ -50,7 +53,7 @@ async function readCloud(db:Firestore,tx?:Transaction){
   const state=initial();
   if(site.exists)state.site=site.data() as Site;
   const saved={} as Snapshot;
-  tables.forEach((table,i)=>{
+  active.forEach((table,i)=>{
     const records=new Map(collections[i].docs.map(doc=>[doc.id,doc.data() as Entry]));
     saved[table]=records;
     if(records.size){
@@ -63,21 +66,31 @@ async function readCloud(db:Firestore,tx?:Transaction){
   return {state,saved,site:site.data()};
 }
 async function local():Promise<DB>{
-  try{return JSON.parse(await readFile(file,"utf8"))}
+  try{return {studio:[],...JSON.parse(await readFile(file,"utf8"))}}
   catch(error){if((error as NodeJS.ErrnoException).code==="ENOENT")return initial();throw error}
 }
 export async function readDB():Promise<DB>{
   const db=firestore();
-  return db?(await readCloud(db)).state:local();
+  if(db)return (await readCloud(db)).state;
+  const state=await local();
+  return {...state,studio:[]};
 }
 export async function lookupUser(userId:string){
   const db=firestore();
   if(!db)return (await local()).users.find(user=>user.id===userId);
   return (await db.collection(tablePath("users")).doc(userId).get()).data() as User|undefined;
 }
+export async function lookupProduction(lessonId:string){
+  const db=firestore();
+  if(!db)return (await local()).studio.find(item=>item.id===lessonId);
+  return (await db.collection(tablePath("studio")).doc(lessonId).get()).data() as Production|undefined;
+}
 export async function readCatalog():Promise<Pick<DB,"site"|"courses">>{
   const db=firestore();
-  if(!db)return local();
+  if(!db){
+    const {site,courses}=await local();
+    return {site,courses};
+  }
   const [site,courses]=await Promise.all([db.doc("academy/site").get(),db.collection(tablePath("courses")).get()]);
   return {
     site:(site.data() as Site|undefined)??defaultSite,
@@ -85,14 +98,14 @@ export async function readCatalog():Promise<Pick<DB,"site"|"courses">>{
   };
 }
 let queue:Promise<unknown>=Promise.resolve();
-export async function writeDB<T>(change:(db:DB)=>T):Promise<T>{
+export async function writeDB<T>(change:(db:DB)=>T,studio=false):Promise<T>{
   const db=firestore();
   if(db) return db.runTransaction(async tx=>{
-    const {state,saved,site}=await readCloud(db,tx);
+    const {state,saved,site}=await readCloud(db,tx,studio);
     const result=change(state);
     if(JSON.stringify(site)!==JSON.stringify(state.site))tx.set(db.doc("academy/site"),state.site);
-    for(const table of tables){
-      const before=saved[table],after=rows(state,table);
+    for(const table of selectedTables(studio)){
+      const before=saved[table]??new Map<string,Entry>(),after=rows(state,table);
       const collection=db.collection(tablePath(table));
       for(const [key,value] of after)if(JSON.stringify(before.get(key))!==JSON.stringify(value))tx.set(collection.doc(key),value);
       for(const key of before.keys())if(!after.has(key))tx.delete(collection.doc(key));

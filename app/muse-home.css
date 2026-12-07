@@ -1,0 +1,105 @@
+.muse-masthead{
+  isolation:isolate;position:relative;overflow:hidden;
+  background:linear-gradient(90deg,#15141be8 0%,#19171ed1 33%,#1b161d62 68%,#21191335),linear-gradient(0deg,#15141bdc,transparent 44%);
+}
+.muse-mast-grid{
+  display:grid;grid-template-columns:1fr minmax(0,1fr);align-items:center;column-gap:clamp(22px,4vw,68px);
+  padding-block:clamp(54px,7vw,96px) 23px;
+}
+.muse-mast-copy{position:relative;z-index:1;min-width:0}
+.muse-slogan{color:#f6d570;letter-spacing:.075em;line-height:1.35;align-items:flex-start}
+.muse-slogan svg{flex-shrink:0;stroke:#f6d570}
+.muse-mast-copy h1{color:var(--white);font-size:clamp(3.15rem,6.25vw,7.15rem);line-height:.94;letter-spacing:-.035em;margin:12px 0 22px;text-wrap:balance}
+.muse-mast-copy h1 em{display:block;color:var(--yellow)}
+.muse-lead{font-size:clamp(1rem,1.65vw,1.22rem);color:#dce5fc;max-width:48ch;margin:0 0 25px}
+.muse-hero-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.muse-hero-actions .button{padding-inline:clamp(12px,2vw,23px)}
+.muse-mast-visual{position:relative;min-width:0;perspective:750px;transform:translateY(var(--muse-drift,0px))}
+.muse-mast-visual::before{content:"";position:absolute;inset:6% -6% -8%;background:radial-gradient(ellipse at 56% 58%,#ef9c4b5e,transparent 68%);pointer-events:none}
+.muse-mast-stage{position:relative;aspect-ratio:1.13;transform:rotateX(var(--muse-tilt-x,0deg)) rotateY(var(--muse-tilt-y,0deg)) scale(var(--muse-depth,1));transition:transform .23s ease-out}
+.muse-mast-stage img{object-fit:contain;object-position:center bottom;animation:muse-float 7s ease-in-out infinite;filter:drop-shadow(0 20px 22px #0b0809a6)}
+.muse-highlights{
+  list-style:none;margin:clamp(22px,5vw,54px) 0 0;padding:18px 0 0;border-top:1px solid #dce5ff38;grid-column:1/-1;
+  display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;
+}
+.muse-highlights li{display:flex;align-items:center;gap:7px;font-size:.9rem;color:#e7edff}
+.muse-highlights svg{color:var(--yellow);flex-shrink:0}
+.muse-curriculum,.muse-audience{background:linear-gradient(155deg,#17151ce8,#292329bb)}
+.muse-examples,.muse-formations{background:linear-gradient(125deg,#252018e8,#1d191fcb)}
+.muse-section-head{max-width:850px;margin-bottom:clamp(22px,4vw,44px)}
+.muse-section-head h2{font-size:clamp(2.65rem,6vw,5.65rem);line-height:.94;text-wrap:balance}
+.muse-section-head .eyebrow{margin-bottom:12px}
+.muse-section-head p{color:#e0e7fd;margin-top:16px}
+.muse-practice-link{display:inline-flex;align-items:center;gap:6px;color:#ffd58d;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.muse-practice-link:hover{color:var(--white)}
+.muse-module-grid,.muse-audience-grid,.muse-examples-grid,.muse-formations-grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:15px;
+}
+.muse-module,.muse-example,.muse-audience-grid article,.muse-formations-grid article{
+  min-width:0;padding:clamp(16px,3vw,32px);border:1px solid #e9cfad3b;border-radius:20px;
+  background:linear-gradient(145deg,#322a2be8,#1c1a21f5 75%);box-shadow:0 12px 30px #0d08084d,inset 0 1px #fff1;
+  transition:transform .24s,border-color .24s,box-shadow .24s;
+}
+.muse-module:hover,.muse-example:hover,.muse-audience-grid article:hover,.muse-formations-grid article:hover{
+  border-color:#e9b46d9e;box-shadow:0 17px 37px #0e080b8c;transform:translateY(-4px)
+}
+.muse-module:nth-child(2n),.muse-audience-grid article:nth-child(4n+2){background:linear-gradient(145deg,#292e35ed,#1b1a20f5 78%)}
+.muse-module-kicker{display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:.86rem;color:var(--yellow);margin-bottom:12px}
+.muse-module-kicker span:last-child{color:#c9d9ff}
+.muse-module h3,.muse-example h3,.muse-audience-grid h3,.muse-formations-grid h3,.muse-enrollment h3{font-size:clamp(1.25rem,2.2vw,1.8rem);line-height:1.12;margin-bottom:8px}
+.muse-module p,.muse-example p,.muse-audience-grid p,.muse-formations-grid p,.muse-enrollment p{color:#d6e2ff}
+.muse-audience-grid p,.muse-enrollment p{margin-bottom:0}
+.muse-module ul,.muse-example ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:5px}
+.muse-module ul li,.muse-example ul li{display:flex;align-items:start;gap:7px}
+.muse-module svg,.muse-example svg,.muse-formations-grid article>svg{color:var(--yellow);flex-shrink:0}
+.muse-module details,.muse-example details{border-top:1px solid var(--line);padding-top:12px}
+.muse-module summary,.muse-example summary{font-weight:800;color:#eef3ff;cursor:pointer}
+.muse-module ol{list-style:none;padding:4px 0 0;margin:0}
+.muse-module ol li{display:grid;grid-template-columns:2ch 1fr auto;gap:9px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);line-height:1.28}
+.muse-module ol li>span:first-child{color:var(--yellow);font-variant-numeric:tabular-nums}
+.muse-module ol small{color:#c9d9ff}
+.muse-enrollment{margin-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+  padding:clamp(17px,3vw,30px);border:1px solid #ffd23d59;border-radius:20px;background:#28211c}
+.muse-examples-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.muse-example>svg,.muse-formations-grid article>svg{margin-bottom:12px}
+.muse-demo-ui{margin:13px 0;padding:13px;border:1px solid #ead0ae3b;border-radius:12px;background:#151319}
+.muse-demo-ui span{font-size:.8rem;font-weight:800;color:#a7c7ff}
+.muse-demo-ui p{margin:4px 0 0;min-height:4.5em;line-height:1.38}
+.muse-example details ul{margin-top:10px}
+.muse-example video{display:block;width:100%;margin-top:12px;border-radius:12px}
+.muse-audience-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.muse-audience-grid h3{font-size:clamp(1.12rem,1.8vw,1.45rem)}
+.muse-formations-grid{align-items:stretch}
+.muse-formations-grid article{display:flex;flex-direction:column;align-items:flex-start}
+.muse-formations-grid .muse-formation-primary{border-color:#f0b66a99;background:linear-gradient(145deg,#513429,#211c23 75%)}
+.muse-formations-grid article a{margin-top:auto}
+.muse-faq-group{margin-bottom:24px}
+.muse-faq-group>h3{color:var(--yellow);margin:0 0 10px}
+.muse-source-links{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:14px}
+.muse-source-links a{display:inline-flex;align-items:center;gap:5px;text-decoration:underline;text-underline-offset:4px}
+.muse-enter,.muse-mast-copy,.muse-mast-copy h1 em{animation:muse-enter .56s both cubic-bezier(.2,.68,.2,1)}
+.muse-mast-copy h1 em{animation-delay:.11s}
+@keyframes muse-enter{from{transform:translateY(13px);opacity:.65}to{transform:none;opacity:1}}
+@keyframes muse-float{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@media(max-width:1020px){.muse-audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .muse-masthead{background:linear-gradient(180deg,#17151de3 6%,#19161ec7 42%,#30211c45 70%,#17151dd6)}
+  .muse-mast-grid{grid-template-columns:minmax(0,1fr);padding-top:26px;row-gap:10px}
+  .muse-slogan{margin-bottom:5px}
+  .muse-mast-copy h1{font-size:clamp(2.1rem,8.6vw,4.5rem);margin-bottom:14px}
+  .muse-lead{margin-bottom:15px}
+  .muse-hero-actions{display:grid;grid-template-columns:1.08fr 1fr;gap:8px;align-items:stretch;max-width:420px}
+  .muse-hero-actions .button{min-height:44px;font-size:.82rem;padding:5px 7px;gap:4px;line-height:1.15;text-wrap:balance}
+  .muse-hero-actions .button svg{width:14px;flex-shrink:0}
+  .muse-mast-stage{max-width:420px;margin-inline:auto;aspect-ratio:1.14}
+  .muse-highlights{margin-top:0;justify-content:flex-start;gap:9px 13px}
+  .muse-highlights li{font-size:.84rem}
+  .muse-examples-grid,.muse-module-grid,.muse-formations-grid{grid-template-columns:1fr}
+  .muse-demo-ui p{min-height:0}
+}
+@media(max-width:390px){.muse-audience-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){
+  .muse-mast-visual,.muse-module:hover,.muse-example:hover,.muse-audience-grid article:hover,.muse-formations-grid article:hover{transform:none}
+  .muse-mast-stage{transform:none;transition:none}
+  .muse-mast-stage img,.muse-enter,.muse-mast-copy,.muse-mast-copy h1 em{animation:none}
+}

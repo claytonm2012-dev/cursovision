@@ -4,9 +4,9 @@ Projeto independente em Next.js para a página comercial, checkout, área do alu
 
 ## Direção visual e referências
 
-- A [Vision Code](https://visioncode-site.vercel.app/) fornece o símbolo, a imagem do olho, Lilita One em peso 400 e Bricolage Grotesque variável de 200 a 800. A paleta base preserva azul `#2340e0`, laranja `#ff5a26`, amarelo `#ffd23d`, creme `#faf3e3`, rosa `#ffc4dd` e marinho `#070d2e`. O site adapta o formato de pílula com sombra dos botões oficiais e cria novos gradientes a partir das cores da marca.
+- A [Vision Code](https://visioncode-site.vercel.app/) fornece o símbolo, Lilita One em peso 400 e Bricolage Grotesque variável de 200 a 800. A paleta base preserva azul `#2340e0`, laranja `#ff5a26`, amarelo `#ffd23d`, creme `#faf3e3`, rosa `#ffc4dd` e marinho `#070d2e`. O site adapta o formato de pílula com sombra dos botões oficiais e cria novos gradientes a partir das cores da marca.
 - A [página do Reel Pronto](https://reelpronto.eduardoia.com.br/checkout-novo/) orienta a sequência comercial de demonstração por comando, exemplos de estilos, materiais e perguntas frequentes. O Motion AI usa uma trilha mais ampla de edição, movimento, áudio e produção comercial.
-- A gravação local `studio-motion/public/referencias/vision/animacao-referencia.mp4` foi observada para as entradas tipográficas, o ritmo e o escalonamento dos elementos do primeiro plano. O arquivo com o nome exato do briefing não foi localizado. A abertura usa a imagem oficial do olho e geometria original em Three.js.
+- A gravação local `studio-motion/public/referencias/vision/animacao-referencia.mp4` serviu de referência para as entradas tipográficas e o ritmo. O fundo da página comercial usa as camadas e as coordenadas de `trilha.zip`, em um cenário contínuo com paralaxe e traçado progressivo ligado ao scroll.
 
 ## Ambiente local
 

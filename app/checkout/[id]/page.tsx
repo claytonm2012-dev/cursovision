@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {readCatalog} from "../../../lib/store";
 import {currentUser} from "../../../lib/security";
-import {brl,price,purchasable} from "../../../lib/model";
+import {brl,museId,price,purchasable} from "../../../lib/model";
 import {sandbox} from "../../../lib/commerce";
 import {CheckoutForm} from "../../forms";
 export default async function Page({params}:{params:Promise<{id:string}>}){
@@ -15,6 +15,6 @@ export default async function Page({params}:{params:Promise<{id:string}>}){
       <h2>{brl(price(course))}</h2><p>{course.conditions}</p><p>{course.cancellation}</p>
       <p>Pix e cartão conforme as opções apresentadas pelo Mercado Pago.</p>
       {!user?<div className="row"><Link className="button" href={"/conta?next=/checkout/"+id}>Entrar para comprar</Link><Link href={"/conta?modo=cadastro&next=/checkout/"+id}>Criar conta</Link></div>:ready?<CheckoutForm courseId={id}/>:<p>Pagamento em configuração.</p>}
-    </>:<><p>As inscrições ainda não estão abertas.</p><Link className="button" href="/#oferta">Voltar à oferta</Link></>}
+    </>:<><p>As inscrições ainda não estão abertas.</p><Link className="button" href={id===museId?"/#matricula-muse":id==="motion-ai"?"/motion-design#oferta":"/#formacoes"}>Voltar à oferta</Link></>}
   </div></div></section>;
 }

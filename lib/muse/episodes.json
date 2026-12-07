@@ -1,0 +1,1027 @@
+{
+  "CATS": {
+    "ini": {
+      "label": "Iniciantes e cotidiano",
+      "color": "var(--c-ini)"
+    },
+    "cri": {
+      "label": "Criadores de conteúdo",
+      "color": "var(--c-cri)"
+    },
+    "emp": {
+      "label": "Empreendedores",
+      "color": "var(--c-emp)"
+    },
+    "ava": {
+      "label": "Profissionais e avançados",
+      "color": "var(--c-ava)"
+    }
+  },
+  "VIDEOS": [
+    {
+      "n": 1,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "55s",
+      "title": "Você está usando IA do jeito errado (e nem sabe)",
+      "hook": "Você provavelmente está usando inteligência artificial da maneira errada — e o problema não é a IA, é o jeito que você pede.",
+      "obj": "Apresentar o Muse, tirar o medo de quem nunca usou e levar o espectador a criar a conta e fazer a primeira conversa do jeito certo.",
+      "script": "Você provavelmente está usando inteligência artificial da maneira errada. A maioria das pessoas abre o chat, digita uma pergunta solta e acha a resposta fraca. O Muse funciona diferente: ele lembra do contexto, pesquisa na web com fontes e se conecta às suas ferramentas. Nesta série de 30 vídeos, eu vou te ensinar do zero — hoje, você cria sua conta e faz sua primeira conversa do jeito certo. Nos próximos vídeos, a gente organiza sua rotina, seus estudos e até o seu negócio com ele.",
+      "steps": [
+        "Baixe o app do Muse ou abra a plataforma no navegador",
+        "Crie a conta e confirme o cadastro (comece no plano gratuito)",
+        "Abra uma conversa nova",
+        "Envie o prompt de apresentação abaixo",
+        "Salve a conversa para continuar depois"
+      ],
+      "prompt": "Oi! Sou iniciante e quero aprender a te usar no dia a dia. Me faça 3 perguntas para entender minha rotina e, com base nas respostas, sugira 5 formas práticas de você me ajudar esta semana.",
+      "result": "O Muse faz perguntas de contexto e devolve sugestões personalizadas — a primeira conversa já gera valor real, não uma resposta genérica.",
+      "cta": "Segue o perfil: amanhã eu mostro como pedir do jeito certo e destravar respostas muito melhores.",
+      "caption": "Episódio 1 da série Dominando o Muse 🚀 Você não precisa ser expert em tecnologia para usar IA — precisa aprender a pedir. Hoje: conta criada e primeira conversa feita do jeito certo. Salva esse vídeo e acompanha a série! #InteligenciaArtificial #MuseAI #Produtividade #IA",
+      "cover": "Rosto surpreso apontando para o celular + texto “VOCÊ USA IA ERRADO” + chat ao fundo"
+    },
+    {
+      "n": 2,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "60s",
+      "title": "O prompt perfeito existe: contexto, tarefa e formato",
+      "hook": "A diferença entre uma resposta inútil e uma resposta perfeita são três linhas. Vou te mostrar.",
+      "obj": "Ensinar a fórmula de prompt (contexto + tarefa + formato) que muda imediatamente a qualidade de qualquer resposta.",
+      "script": "Resposta ruim quase sempre é pedido ruim. A fórmula que eu uso tem três partes: contexto, tarefa e formato. Contexto: quem você é e qual é a situação. Tarefa: exatamente o que você quer. Formato: como a resposta deve vir — lista, tabela, texto curto. Olha a diferença entre pedir “me ajuda com um e-mail” e o prompt que está na tela. Mesmo pedido, outro nível de resposta. Testa hoje e me conta.",
+      "steps": [
+        "Abra uma conversa nova no Muse",
+        "Escreva o contexto em 1–2 linhas (quem você é, qual a situação)",
+        "Descreva a tarefa com um verbo claro",
+        "Defina o formato e o tamanho da resposta",
+        "Peça ajustes na conversa em vez de recomeçar do zero"
+      ],
+      "prompt": "Contexto: sou vendedor autônomo e preciso responder a um cliente que achou meu preço alto. Tarefa: escreva uma resposta educada que defenda o valor do serviço, sem dar desconto. Formato: no máximo 5 linhas, tom cordial, pronto para copiar e enviar.",
+      "result": "Uma resposta pronta para uso, no tom e no tamanho pedidos — sem rodeios e sem retrabalho.",
+      "cta": "Comenta “FÓRMULA” que no próximo vídeo eu uso isso para organizar a sua semana inteira.",
+      "caption": "Contexto + Tarefa + Formato = prompt que funciona. Ep. 2 da série: pare de brigar com a IA e comece a dirigir a conversa. Salva para usar no próximo prompt! #Prompts #MuseAI #IA #Produtividade",
+      "cover": "Texto “3 LINHAS = RESPOSTA PERFEITA” com a fórmula C+T+F em destaque"
+    },
+    {
+      "n": 3,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "65s",
+      "title": "Sua semana organizada em 2 minutos",
+      "hook": "Me dá dois minutos e eu organizo a sua semana inteira — sem planilha, sem app complicado.",
+      "obj": "Mostrar o Muse montando uma rotina semanal realista, em blocos, a partir dos compromissos do espectador.",
+      "script": "Domingo à noite, cabeça cheia, semana começando no improviso. Joga seus compromissos no Muse: trabalho, treino, estudos, família. Ele devolve a semana montada em blocos, com horários realistas e respiro entre as tarefas. E se você conectar seu Google Agenda, ele trabalha em cima dos seus compromissos de verdade. Organização não é talento, é sistema — e agora o sistema faz a parte chata.",
+      "steps": [
+        "Liste seus compromissos fixos da semana",
+        "Envie a lista com o prompt abaixo",
+        "Ajuste os blocos que não couberem na sua realidade",
+        "Peça a versão em checklist diário",
+        "Repita a revisão toda semana em 2 minutos"
+      ],
+      "prompt": "Monte minha semana: trabalho das 9h às 18h (seg–sex), treino seg/qua/sex às 7h, estudo de inglês 30 min por dia, sábado livre. Organize em blocos de tempo, com pausas, e gere um checklist para cada dia.",
+      "result": "Semana estruturada em blocos de tempo + checklists diários prontos para seguir.",
+      "cta": "Salva esse vídeo e faz o teste hoje. Amanhã: pesquisar na internet sem cair em resposta inventada.",
+      "caption": "Sua semana montada em 2 minutos ⏱️ O segredo não é força de vontade, é ter um sistema. Ep. 3 da série Dominando o Muse. #Rotina #Produtividade #MuseAI #Organização",
+      "cover": "Calendário semanal em blocos coloridos + texto “2 MINUTOS”"
+    },
+    {
+      "n": 4,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "60s",
+      "title": "Pesquise com fontes, não com achismo",
+      "hook": "IA que responde sem fonte é só um palpite bem escrito. Aprenda a exigir a fonte.",
+      "obj": "Ensinar pesquisa inteligente com verificação: fontes citadas, datas e separação entre fato e opinião.",
+      "script": "O erro mais perigoso com IA é acreditar em tudo. Quando peço uma pesquisa ao Muse, exijo três coisas: fontes citadas, datas e o que é fato versus opinião. Ele busca na web, cruza as informações e mostra de onde veio cada afirmação. Aí sim dá para decidir. Pesquisa boa não é a resposta mais rápida — é a que você consegue verificar.",
+      "steps": [
+        "Defina a pergunta com precisão (tema, local, período)",
+        "Peça fontes e datas dentro do próprio prompt",
+        "Abra pelo menos duas das fontes citadas",
+        "Peça um resumo final com o nível de confiança",
+        "Salve os links úteis para consultar depois"
+      ],
+      "prompt": "Pesquise: quais são as taxas médias de maquininha de cartão para autônomos no Brasil hoje? Cite as fontes com datas, separe fato de estimativa e monte uma tabela comparativa.",
+      "result": "Tabela comparativa com fontes e datas — uma decisão baseada em dado verificável, não em palpite.",
+      "cta": "Segue a série: no próximo vídeo, o Muse vira seu professor particular.",
+      "caption": "Pesquisa com fonte ou não é pesquisa. 🔎 Aprenda a pedir data, fonte e a separação entre fato e opinião. Ep. 4. #Pesquisa #MuseAI #IA #Estudos",
+      "cover": "Lupa sobre uma tabela + texto “EXIJA A FONTE”"
+    },
+    {
+      "n": 5,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "70s",
+      "title": "Um professor particular dentro do bolso",
+      "hook": "Você não precisa de cursinho para começar — precisa de um plano e de alguém que te faça perguntas.",
+      "obj": "Criar um plano de estudos com método ativo (explicação + perguntas de revisão + correção) usando o Muse.",
+      "script": "Estudar sozinho falha por falta de método, não de inteligência. Com o Muse, eu monto um plano de 4 semanas, peço para ele me ensinar em linguagem simples e, o mais importante: peço perguntas de revisão, como um professor. Ele explica, eu respondo, ele corrige. Isso é estudo ativo — e é o que faz o conteúdo ficar na cabeça. Escolhe um assunto hoje e começa.",
+      "steps": [
+        "Escolha o tema e o objetivo (prova, trabalho, hobby)",
+        "Peça o plano de estudos com o prompt abaixo",
+        "Estude um tópico por vez, sem pular etapas",
+        "Peça um quiz de 5 perguntas ao fim de cada sessão",
+        "Revise os erros no dia seguinte"
+      ],
+      "prompt": "Quero aprender Excel do zero em 4 semanas, estudando 40 min por dia para usar no trabalho. Monte o plano semanal e, ao final de cada sessão, me faça 5 perguntas de revisão e corrija minhas respostas.",
+      "result": "Plano de estudos estruturado + revisões com correção — estudo ativo de verdade, não só leitura.",
+      "cta": "Comenta o que você quer aprender. Próximo vídeo: o Muse resolvendo os pepinos que você evita há dias.",
+      "caption": "Professor particular, plano pronto e revisão com correção. 📚 Ep. 5 da série: estudar com método usando IA. #Estudos #MuseAI #Aprendizado #Produtividade",
+      "cover": "Livro e celular + texto “PROFESSOR NO BOLSO”"
+    },
+    {
+      "n": 6,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "55s",
+      "title": "Os pepinos que você evita, resolvidos",
+      "hook": "Aquela mensagem que você está adiando há três dias? A gente resolve em 30 segundos.",
+      "obj": "Resolver tarefas cotidianas adiadas — mensagens difíceis, negociações simples e decisões pequenas — com opções prontas.",
+      "script": "Responder ao cliente chato, negociar um prazo, escolher entre dois orçamentos… São tarefas pequenas que drenam o dia. Eu descrevo a situação para o Muse, peço duas ou três opções de resposta com tons diferentes e escolho. Ele não decide por mim — ele organiza o problema até a decisão ficar fácil. Pepino resolvido, cabeça livre.",
+      "steps": [
+        "Descreva a situação com contexto (quem, o quê, desde quando)",
+        "Peça opções com tons diferentes",
+        "Escolha a melhor e peça os ajustes finos",
+        "Copie, revise e envie"
+      ],
+      "prompt": "Preciso avisar a um cliente que o prazo vai atrasar 5 dias por causa de um fornecedor. Escreva 3 versões da mensagem: uma direta, uma mais cordial e uma que ofereça uma compensação. Tom profissional, sem soar desculpa esfarrapada.",
+      "result": "Três versões prontas da mensagem, para escolher e enviar — a tarefa adiada sai da frente em minutos.",
+      "cta": "Salva para o próximo pepino. Amanhã: sua caixa de e-mails sob controle.",
+      "caption": "Mensagem difícil não precisa travar o seu dia. Ep. 6: opções prontas, você só escolhe. #Comunicação #MuseAI #Produtividade",
+      "cover": "Balão de mensagem + texto “30 SEGUNDOS”"
+    },
+    {
+      "n": 7,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "65s",
+      "title": "Caixa de entrada zero (ou quase)",
+      "hook": "Duzentos e-mails não lidos não são um problema de tempo. São um problema de triagem.",
+      "obj": "Demonstrar a triagem de e-mails com o conector do Gmail: urgências, pendências e rascunhos de resposta com aprovação humana.",
+      "script": "Com o Gmail conectado, eu peço ao Muse um resumo do que importa: o que é urgente, o que espera resposta e o que é só ruído. Ele lê, classifica e ainda rascunha as respostas. Eu reviso e aprovo — nada sai sem meu ok. Em dez minutos, a caixa de entrada vira uma lista curta de decisões. É assim que se usa IA com as suas ferramentas de verdade.",
+      "steps": [
+        "Conecte o Gmail nas integrações do Muse",
+        "Peça o resumo de urgências com o prompt abaixo",
+        "Revise a classificação (urgente / espera resposta / ruído)",
+        "Peça rascunhos de resposta para os mais importantes",
+        "Aprove cada envio antes de disparar"
+      ],
+      "prompt": "Analise meus e-mails não lidos: liste os urgentes, os que esperam minha resposta e os que posso ignorar. Para os 3 mais importantes, rascunhe uma resposta curta. Não envie nada sem minha aprovação.",
+      "result": "Inbox triada e rascunhos prontos para revisão — a caixa de entrada vira uma lista curta de decisões.",
+      "cta": "Segue a série — amanhã, lembretes que rodam sozinhos enquanto você vive a sua vida.",
+      "caption": "E-mail sob controle em 10 minutos. 📥 Conector do Gmail + triagem inteligente. Ep. 7. #Gmail #MuseAI #Produtividade #IA",
+      "cover": "Ícone de e-mail com contador caindo + texto “200 E-MAILS → 10 MIN”"
+    },
+    {
+      "n": 8,
+      "cat": "ini",
+      "level": "Iniciante",
+      "dur": "60s",
+      "title": "Lembretes e rotinas que rodam sozinhos",
+      "hook": "E se a IA te lembrasse das coisas antes de você esquecer — toda semana, sozinha?",
+      "obj": "Criar a primeira rotina recorrente do espectador (resumo semanal, checklist diário), o primeiro passo de assistente de verdade.",
+      "script": "Memória boa é a que você não precisa usar. No Muse, eu crio rotinas: toda segunda, um resumo da minha semana; todo dia às 8h, meu checklist. Você pede uma vez e ele executa no horário, sempre. É o primeiro passo para sair do “usar IA” e entrar no “ter um assistente”. Configura uma rotina hoje e sente a diferença amanhã de manhã.",
+      "steps": [
+        "Pense em uma tarefa que se repete toda semana",
+        "Descreva a tarefa, o dia e o horário",
+        "Peça a criação da rotina com o prompt abaixo",
+        "Confirme o agendamento",
+        "Ajuste a rotina quando sua vida mudar"
+      ],
+      "prompt": "Crie uma rotina: toda segunda-feira às 8h, monte um resumo da minha semana com meus compromissos e as 3 prioridades que eu definir. Hoje, minhas prioridades são: [liste as suas].",
+      "result": "Rotina recorrente ativa, executando no horário sem você precisar lembrar dela.",
+      "cta": "Fecha a trilha iniciante salvando a playlist. Amanhã começa a trilha dos criadores: achar o vídeo viral do seu nicho.",
+      "caption": "Peça uma vez, receba sempre. ⏰ Rotinas automáticas no Muse — Ep. 8, fechando a trilha iniciante. #Rotina #Automação #MuseAI",
+      "cover": "Relógio + texto “ELE LEMBRA POR VOCÊ”"
+    },
+    {
+      "n": 9,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "60s",
+      "title": "Ache o vídeo viral do seu nicho",
+      "hook": "Antes de gravar qualquer vídeo, eu pergunto isso aqui. E ele me entrega os virais do nicho.",
+      "obj": "Usar a pesquisa do Muse para mapear vídeos virais de um nicho e extrair os padrões que se repetem.",
+      "script": "Viral raramente é sorte: é padrão repetido. Eu peço ao Muse para pesquisar os vídeos que estão estourando no meu nicho e analisar o que eles têm em comum: gancho, duração, formato, promessa. Em minutos, tenho um mapa do que funciona — e ideias que são minhas, inspiradas na estrutura, não cópia. Referência boa é atalho, não atalho para copiar.",
+      "steps": [
+        "Defina o nicho e a plataforma (Reels, TikTok ou Shorts)",
+        "Peça a pesquisa com o prompt abaixo",
+        "Analise os padrões que o Muse listar",
+        "Transforme 3 padrões em ideias suas",
+        "Salve as ideias na sua pauta"
+      ],
+      "prompt": "Pesquise os vídeos curtos que mais viralizaram no nicho de [seu nicho] nos últimos 30 dias. Liste título, gancho dos 3 primeiros segundos, duração e formato. Depois, resuma os 5 padrões que mais se repetem.",
+      "result": "Um mapa dos virais do nicho com padrões acionáveis para criar conteúdo original.",
+      "cta": "Comenta seu nicho que eu te digo o que pesquisar. Amanhã: tendências antes de todo mundo.",
+      "caption": "Viral é padrão, não sorte. 🎯 Ep. 9 — trilha dos criadores: mapeando o que funciona no seu nicho. #Conteúdo #Reels #MuseAI #Criadores",
+      "cover": "Gráfico de crescimento + texto “OS VIRAIS DO SEU NICHO”"
+    },
+    {
+      "n": 10,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "55s",
+      "title": "Tendência antes de virar tendência",
+      "hook": "Quem chega na tendência no dia 1 cresce. Quem chega no dia 30, imita. Veja como eu chego no dia 1.",
+      "obj": "Identificar tendências emergentes do nicho com pesquisa datada, incluindo formatos que estão crescendo fora do Brasil.",
+      "script": "Tendência tem janela curta. Eu uso o Muse para varrer o que está começando a crescer no meu nicho: formatos novos, áudios em ascensão, temas que lá fora já estão usando e ainda não chegaram aqui. Ele me entrega com datas e fontes — eu decido rápido e gravo enquanto ainda é novidade.",
+      "steps": [
+        "Peça a varredura de tendências com o prompt abaixo",
+        "Filtre o que combina com o seu público",
+        "Grave 1 vídeo de teste em até 24 horas",
+        "Meça o resultado e repita o que funcionar"
+      ],
+      "prompt": "Quais formatos e temas estão começando a crescer no nicho de [seu nicho] nesta semana? Inclua o que está em alta fora do Brasil e ainda é pouco explorado aqui. Cite fontes e datas.",
+      "result": "Lista de tendências emergentes com fontes e datas, pronta para virar pauta imediata.",
+      "cta": "Salva e age em 24 horas — tendência não espera. Próximo vídeo: analisar concorrente sem achismo.",
+      "caption": "Chegar cedo é a estratégia. 📈 Ep. 10: tendências com data e fonte. #Tendências #Criadores #MuseAI",
+      "cover": "Seta subindo + texto “ANTES DE TODO MUNDO”"
+    },
+    {
+      "n": 11,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "70s",
+      "title": "Analise concorrentes como um estrategista",
+      "hook": "Seu concorrente posta todo dia e você não sabe por que ele cresce? Eu analiso o perfil dele em minutos.",
+      "obj": "Fazer uma análise estruturada de perfis concorrentes do Instagram e encontrar as lacunas de conteúdo que eles não ocupam.",
+      "script": "Com o Instagram conectado, eu peço ao Muse uma análise do perfil concorrente: frequência, formatos que mais engajam, temas recorrentes e os ganchos que ele repete. Não é para copiar — é para entender o jogo e encontrar os espaços que ele não ocupa. Estratégia é saber onde você ganha.",
+      "steps": [
+        "Escolha 2–3 concorrentes diretos do seu nicho",
+        "Peça a análise com o prompt abaixo",
+        "Identifique os padrões e as lacunas",
+        "Defina o seu diferencial de conteúdo a partir das lacunas",
+        "Repita a análise todo mês"
+      ],
+      "prompt": "Analise o perfil @[concorrente]: frequência de posts, formatos com maior engajamento, temas e ganchos mais usados. No final, liste 3 lacunas de conteúdo que ele não explora e que eu posso ocupar.",
+      "result": "Raio-x do concorrente + lacunas claras para posicionar o seu conteúdo.",
+      "cta": "Amanhã: roteiro de Reels em 60 segundos, com gancho que segura até o fim.",
+      "caption": "Analisar não é copiar — é encontrar o espaço vazio. 🔍 Ep. 11. #Estratégia #Instagram #MuseAI #Criadores",
+      "cover": "Lupa sobre um perfil + texto “RAIO-X DO CONCORRENTE”"
+    },
+    {
+      "n": 12,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "65s",
+      "title": "Roteiro de Reels em 60 segundos",
+      "hook": "Um roteiro bom tem 4 partes. Se falta uma, o dedo desliza. Eu gero o meu assim.",
+      "obj": "Gerar um roteiro completo com estrutura de retenção (gancho, contexto, entrega, CTA), tempos estimados e textos de tela.",
+      "script": "Gancho, contexto, entrega e chamada. É essa a espinha de todo vídeo meu. Eu passo o tema para o Muse e peço o roteiro já dividido nessas 4 partes, com tempo estimado de cada uma e o texto da tela. Ele rascunha em segundos; eu ajusto com a minha voz. IA escreve a estrutura — a personalidade continua sendo sua.",
+      "steps": [
+        "Defina o tema e a promessa do vídeo",
+        "Peça o roteiro estruturado com o prompt abaixo",
+        "Ajuste o texto para a sua voz",
+        "Marque os textos que vão aparecer na tela",
+        "Grave lendo por blocos, um de cada vez"
+      ],
+      "prompt": "Escreva um roteiro de Reels de 60 segundos sobre [tema]. Estrutura: gancho nos 3 primeiros segundos, contexto rápido, entrega em 3 pontos e CTA final. Inclua o texto que aparece na tela em cada parte e a duração estimada de cada bloco.",
+      "result": "Roteiro completo, cronometrado e pronto para gravar — com textos de tela incluídos.",
+      "cta": "Testa hoje e me marca no resultado. Amanhã: transformar referência visual em pauta.",
+      "caption": "Gancho → contexto → entrega → CTA. A fórmula dos meus roteiros, gerada em 1 minuto. Ep. 12. #Roteiro #Reels #MuseAI",
+      "cover": "Texto “ROTEIRO EM 60s” com as 4 partes listadas"
+    },
+    {
+      "n": 13,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "55s",
+      "title": "Do print à pauta: referências que viram conteúdo",
+      "hook": "Sua pasta de salvos está cheia de vídeos que você nunca vai usar. Até hoje.",
+      "obj": "Transformar referências salvas (links e prints) em ideias originais, analisando a estrutura sem copiar o conteúdo.",
+      "script": "Todo criador salva referência e nunca volta nela. Eu jogo os links e prints no Muse e peço: o que esse conteúdo tem de estrutura, e como eu adapto para o meu tema sem copiar? Ele devolve ideias novas, com gancho e ângulo meus. Referência deixa de ser cemitério e vira fábrica de pauta.",
+      "steps": [
+        "Junte 5 referências salvas do seu nicho",
+        "Envie os links/prints ao Muse",
+        "Peça a análise estrutural de cada uma",
+        "Gere variações com o seu ângulo e sua experiência",
+        "Agende as melhores ideias"
+      ],
+      "prompt": "Vou te enviar 5 referências de vídeos do meu nicho. Para cada uma, identifique gancho, estrutura e por que funcionou. Depois, crie uma ideia original minha a partir de cada estrutura, sem copiar o conteúdo.",
+      "result": "Cinco ideias originais nascidas das suas próprias referências — pauta pronta sem copiar ninguém.",
+      "cta": "Desenterra seus salvos hoje. Próximo vídeo: 30 dias de conteúdo planejados em uma tarde.",
+      "caption": "Seus salvos viraram pauta. 💡 Ep. 13. #Criadores #Conteúdo #MuseAI",
+      "cover": "Seta de “salvos” para “pauta” + texto “SALVOS → PAUTA”"
+    },
+    {
+      "n": 14,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "75s",
+      "title": "30 dias de conteúdo em uma tarde",
+      "hook": "Postar todo dia não é o problema. O problema é decidir o que postar — todo dia. Isso acaba agora.",
+      "obj": "Montar um calendário mensal de conteúdo com pilares, formatos variados e objetivos equilibrados (alcance, autoridade e venda).",
+      "script": "Eu defino 3 pilares do meu perfil e peço ao Muse um calendário de 30 dias: tema, formato, gancho e objetivo de cada post. Ele equilibra conteúdo de alcance, de autoridade e de venda. Depois eu só executo — a decisão cansativa já foi tomada. Criador profissional não improvisa calendário; improvisa só na frente da câmera.",
+      "steps": [
+        "Defina 3 pilares de conteúdo do seu perfil",
+        "Informe a frequência e os formatos que você grava",
+        "Peça o calendário com o prompt abaixo",
+        "Ajuste datas, campanhas e datas comemorativas",
+        "Revise o calendário semanalmente"
+      ],
+      "prompt": "Monte um calendário de 30 dias para meu perfil de [nicho]. Pilares: [educativo, bastidores, prova social]. Um post por dia, alternando Reels, carrossel e stories. Para cada dia: tema, formato, gancho e objetivo (alcance, autoridade ou venda).",
+      "result": "Calendário mensal completo, equilibrado e pronto para executar sem improviso de pauta.",
+      "cta": "Salva esse vídeo antes de montar o seu. Amanhã: legendas que fazem parar o dedo.",
+      "caption": "Um mês de conteúdo, zero improviso na pauta. 🗓️ Ep. 14. #Planejamento #Conteúdo #MuseAI",
+      "cover": "Calendário cheio + texto “30 DIAS PLANEJADOS”"
+    },
+    {
+      "n": 15,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "55s",
+      "title": "Legendas que fazem parar o dedo",
+      "hook": "A primeira linha da sua legenda decide se alguém lê o resto. A maioria desperdiça ela.",
+      "obj": "Escrever legendas com primeira linha forte, texto escaneável e uma pergunta final que gera comentários.",
+      "script": "Legenda boa começa como gancho de vídeo: uma frase que cria curiosidade ou dor. Depois, texto curto, quebrado em linhas, com uma chamada clara no fim. Eu peço ao Muse 3 versões da primeira linha e escolho a mais forte. O resto, ele estrutura a partir do meu roteiro. Legenda não é resumo do vídeo — é a segunda chance dele.",
+      "steps": [
+        "Cole o roteiro ou o tema do vídeo na conversa",
+        "Peça 3 opções de primeira linha",
+        "Escolha a mais forte e peça a legenda completa",
+        "Ajuste as hashtags ao seu nicho",
+        "Publique e acompanhe os salvamentos"
+      ],
+      "prompt": "Escreva a legenda deste Reels sobre [tema]. Comece com 3 opções de primeira linha bem fortes. Depois, desenvolva em linhas curtas, feche com uma pergunta para gerar comentários e sugira 8 hashtags do nicho.",
+      "result": "Legenda pronta com abertura forte, pergunta para comentários e hashtags do nicho.",
+      "cta": "Comenta “LEGENDA” se quer mais modelos como esse. Amanhã: estratégia de crescimento com os dados do seu perfil.",
+      "caption": "A legenda é a segunda chance do seu vídeo. ✍️ Ep. 15. #Legenda #Instagram #MuseAI",
+      "cover": "Texto “A 1ª LINHA DECIDE” com uma legenda ao fundo"
+    },
+    {
+      "n": 16,
+      "cat": "cri",
+      "level": "Intermediário",
+      "dur": "70s",
+      "title": "Crescimento com dados, não com sorte",
+      "hook": "Você posta, posta, posta… e não sabe o que está funcionando. Os dados sabem. Pergunte a eles.",
+      "obj": "Analisar o desempenho do próprio perfil (Instagram conectado) e montar um plano de crescimento de 4 semanas baseado em dados.",
+      "script": "Com meu Instagram conectado, peço ao Muse uma leitura dos meus números: quais formatos retêm, quais temas salvam, onde perco o público. Ele cruza isso com o que os concorrentes fazem e monta um plano de 4 semanas. Crescimento deixa de ser torcida e vira processo: testar, medir, repetir o que funciona.",
+      "steps": [
+        "Conecte seu Instagram ao Muse",
+        "Peça a análise dos últimos 30 dias com o prompt abaixo",
+        "Identifique os 3 formatos de melhor desempenho",
+        "Monte o plano de 4 semanas com metas realistas",
+        "Revise os números toda semana e ajuste"
+      ],
+      "prompt": "Analise meu perfil dos últimos 30 dias: formatos e temas com melhor desempenho, melhores horários e pontos de queda. Monte um plano de crescimento de 4 semanas, com metas semanais realistas e o que testar em cada semana.",
+      "result": "Diagnóstico do perfil + plano de crescimento de 4 semanas, baseado nos seus próprios números.",
+      "cta": "Fecha a trilha de criadores salvando a playlist. Amanhã: empreendedores — oportunidades de negócio escondidas nos dados.",
+      "caption": "Postar é metade. Medir é a outra metade. 📊 Ep. 16, fim da trilha de criadores. #Crescimento #Instagram #MuseAI",
+      "cover": "Gráfico dos próprios dados + texto “DADOS > SORTE”"
+    },
+    {
+      "n": 17,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "65s",
+      "title": "Oportunidades de negócio escondidas nas reclamações",
+      "hook": "Se você é empreendedor, precisa conhecer esta função: ela encontra o cliente insatisfeito do seu concorrente.",
+      "obj": "Pesquisar as dores mais frequentes dos clientes de um setor para encontrar demandas mal atendidas — a matéria-prima de uma oferta nova.",
+      "script": "Toda oportunidade nasce de uma reclamação. Eu peço ao Muse para pesquisar o que os clientes do meu setor mais reclamam: em avaliações, fóruns e redes sociais. Ele organiza as dores por frequência — e dor frequente e mal resolvida é oportunidade de negócio. Antes de inventar produto, escute o mercado.",
+      "steps": [
+        "Defina o setor e a região da pesquisa",
+        "Peça o levantamento de dores com o prompt abaixo",
+        "Ordene por frequência e gravidade",
+        "Cruze com o que você sabe fazer bem",
+        "Valide as 3 maiores dores com clientes reais"
+      ],
+      "prompt": "Pesquise as reclamações mais frequentes de clientes de [setor] em [cidade/região]: avaliações, fóruns e redes sociais. Liste as 10 principais dores, quantas vezes aparecem e quais parecem mal resolvidas pelos concorrentes.",
+      "result": "Mapa de dores do mercado, priorizado — ponto de partida concreto para uma oferta nova.",
+      "cta": "Comenta seu setor que eu te digo por onde começar. Amanhã: definir seu cliente ideal com precisão.",
+      "caption": "Oportunidade = dor frequente mal resolvida. 💼 Ep. 17 — trilha dos empreendedores. #Empreendedorismo #Mercado #MuseAI",
+      "cover": "Texto “ONDE ESTÁ O DINHEIRO” sobre avaliações de clientes"
+    },
+    {
+      "n": 18,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "60s",
+      "title": "Quem é seu cliente ideal (de verdade)",
+      "hook": "“Todo mundo” não é cliente. Se você vende para todo mundo, não vende para ninguém.",
+      "obj": "Construir o perfil de cliente ideal (ICP) a partir dos melhores clientes atuais: dores, objeções, canais e mensagem.",
+      "script": "Eu descrevo meus melhores clientes atuais para o Muse — quem compra, quem recompra, quem indica — e ele monta o perfil do cliente ideal: características, dores, onde encontrá-lo e que mensagem funciona com ele. Com o cliente ideal claro, anúncio, conteúdo e abordagem ficam muito mais certeiros.",
+      "steps": [
+        "Liste seus 5 melhores clientes atuais",
+        "Descreva os padrões entre eles (perfil, dor, como chegaram)",
+        "Peça a construção do ICP com o prompt abaixo",
+        "Defina canais e mensagem principal",
+        "Use o ICP em toda decisão de marketing e vendas"
+      ],
+      "prompt": "Com base nestes 5 clientes [descreva cada um], monte o perfil do meu cliente ideal: perfil demográfico, dores principais, objeções comuns, onde ele passa tempo online e a mensagem que mais deve ressoar com ele.",
+      "result": "ICP documentado e acionável, pronto para guiar conteúdo, anúncios e abordagem de vendas.",
+      "cta": "Salva e faz o seu hoje. Próximo vídeo: mapa da concorrência em 10 minutos.",
+      "caption": "Cliente ideal claro = marketing certeiro. 🎯 Ep. 18. #Vendas #Marketing #MuseAI",
+      "cover": "Silhueta de cliente com alvo + texto “SEU CLIENTE IDEAL”"
+    },
+    {
+      "n": 19,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "65s",
+      "title": "Mapa da concorrência em 10 minutos",
+      "hook": "Dez minutos e você sabe exatamente onde seu concorrente é fraco. Eu te mostro o prompt.",
+      "obj": "Montar uma comparação estruturada da concorrência (oferta, preço, posicionamento, forças e fraquezas) com fontes públicas.",
+      "script": "Eu listo meus concorrentes e peço ao Muse uma comparação lado a lado: oferta, preço percebido, posicionamento, pontos fortes e fracos — com pesquisa nas fontes públicas. No fim, ele sugere onde eu me diferencio. Decisão de posicionamento sem achismo: é isso que separa empresa que reage de empresa que lidera.",
+      "steps": [
+        "Liste de 3 a 5 concorrentes diretos",
+        "Peça a comparação estruturada com o prompt abaixo",
+        "Valide preços e ofertas nas fontes citadas",
+        "Escolha o seu diferencial de posicionamento",
+        "Atualize o mapa a cada trimestre"
+      ],
+      "prompt": "Compare estas empresas [lista] no mercado de [setor]: oferta principal, faixa de preço, posicionamento, pontos fortes e fracos, com fontes. Termine sugerindo 2 posicionamentos diferenciados que nenhuma delas ocupa bem.",
+      "result": "Tabela comparativa da concorrência + sugestões de posicionamento que ninguém ocupa bem.",
+      "cta": "Amanhã: script de vendas que não parece script.",
+      "caption": "Concorrência mapeada, posicionamento claro. 🗺️ Ep. 19. #Estratégia #Negócios #MuseAI",
+      "cover": "Tabela comparativa + texto “10 MINUTOS”"
+    },
+    {
+      "n": 20,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "60s",
+      "title": "Script de vendas que não parece script",
+      "hook": "Cliente foge de vendedor que lê script. Mas adora quem entende o problema dele. A diferença é essa.",
+      "obj": "Criar uma abordagem de vendas consultiva — perguntas de diagnóstico primeiro — com respostas honestas para as objeções mais comuns.",
+      "script": "Eu ensino o Muse sobre meu produto e meu cliente ideal, e peço uma abordagem consultiva: perguntas para diagnosticar, não frases para empurrar. Ele monta o roteiro de conversa com as objeções mais comuns e respostas honestas para cada uma. Vender vira conversa — e conversa boa converte.",
+      "steps": [
+        "Descreva seu produto e o cliente ideal (use o Ep. 18)",
+        "Liste as objeções que você mais ouve",
+        "Peça o roteiro consultivo com o prompt abaixo",
+        "Treine o roteiro em voz alta",
+        "Ajuste com o retorno real dos clientes"
+      ],
+      "prompt": "Crie um roteiro de abordagem de vendas para [produto/serviço] voltado a [cliente ideal]. Estilo consultivo: perguntas de diagnóstico primeiro, apresentação só depois. Inclua respostas para as objeções: preço alto, “vou pensar” e “já tenho fornecedor”.",
+      "result": "Roteiro de vendas consultivo, com diagnóstico e respostas prontas para as objeções clássicas.",
+      "cta": "Salva para treinar sua equipe. Amanhã: campanha de marketing completa em uma conversa.",
+      "caption": "Vender é diagnosticar, não empurrar. 🤝 Ep. 20. #Vendas #Empreendedorismo #MuseAI",
+      "cover": "Texto “VENDA SEM SCRIPT” sobre uma conversa de atendimento"
+    },
+    {
+      "n": 21,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "75s",
+      "title": "Uma campanha completa em uma conversa",
+      "hook": "Briefing, conceito, textos e calendário de campanha — em uma única conversa. Olha isso.",
+      "obj": "Planejar uma campanha de marketing ponta a ponta: conceito, ângulos, textos das peças e calendário de publicação.",
+      "script": "Eu entro com o objetivo: vender, captar leads ou lançar. O Muse devolve o conceito da campanha, os ângulos de mensagem, os textos de cada peça e o calendário de publicação. Eu reviso com olhar de dono e ajusto o que não combina com a marca. Nenhuma agência entrega rascunho tão rápido — e o refinamento continua sendo humano.",
+      "steps": [
+        "Defina o objetivo e a oferta da campanha",
+        "Informe o público (use o ICP do Ep. 18)",
+        "Peça o plano completo com o prompt abaixo",
+        "Revise os textos com a voz da sua marca",
+        "Aprove e agende as peças"
+      ],
+      "prompt": "Monte uma campanha de 2 semanas para [oferta], público [ICP], objetivo [vendas/leads]. Entregue: conceito, 3 ângulos de mensagem, textos de 5 posts e 3 anúncios, e o calendário dia a dia.",
+      "result": "Campanha estruturada com peças e calendário prontos para revisão e produção.",
+      "cta": "Amanhã: a reunião que vira plano de ação sozinha.",
+      "caption": "Campanha rascunhada em minutos, refinada por você. 🚀 Ep. 21. #Marketing #Campanha #MuseAI",
+      "cover": "Texto “CAMPANHA EM 1 CONVERSA” sobre peças de campanha"
+    },
+    {
+      "n": 22,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "60s",
+      "title": "Reunião acabou, plano pronto",
+      "hook": "Reunião boa é a que termina com dono e prazo para cada tarefa. A sua termina assim?",
+      "obj": "Transformar anotações de reunião em decisões, tarefas com responsáveis e prazos, e o e-mail de resumo para a equipe.",
+      "script": "Eu colo as anotações da reunião no Muse e peço: decisões tomadas, tarefas com responsável e prazo, e o e-mail de resumo para a equipe. Em um minuto, a reunião vira documento. Nada se perde, ninguém “entendeu diferente”. Reunião sem registro é conversa; com registro, é gestão.",
+      "steps": [
+        "Anote os pontos da reunião (ou transcreva, com consentimento de todos)",
+        "Cole as anotações no Muse",
+        "Peça o resumo estruturado com o prompt abaixo",
+        "Confira nomes, responsáveis e prazos",
+        "Envie o resumo à equipe"
+      ],
+      "prompt": "A partir destas anotações de reunião [cole as anotações], gere: resumo em 5 linhas, lista de decisões, tarefas com responsável e prazo, e um e-mail curto para enviar à equipe com tudo isso.",
+      "result": "Ata estruturada + e-mail de follow-up pronto — a reunião sai do papel direto para a execução.",
+      "cta": "Testa na próxima reunião. Amanhã: atendimento ao cliente mais rápido, sem perder o tom humano.",
+      "caption": "Reunião → decisões → tarefas → e-mail. Em 1 minuto. 📋 Ep. 22. #Gestão #Produtividade #MuseAI",
+      "cover": "Texto “REUNIÃO → PLANO” sobre uma ata se formando"
+    },
+    {
+      "n": 23,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "60s",
+      "title": "Atendimento rápido sem perder o tom humano",
+      "hook": "Responder à mesma pergunta 20 vezes por dia não é atendimento. É desperdício de gente boa.",
+      "obj": "Criar uma base de respostas-modelo para as perguntas frequentes, no tom da marca, para a equipe usar e personalizar.",
+      "script": "Eu junto as perguntas que mais recebo e peço ao Muse respostas-modelo no tom da minha marca: curtas, claras e com o próximo passo. A equipe usa como base e personaliza antes de enviar. Resposta rápida, padrão de qualidade e tempo livre para os casos que realmente precisam de um humano.",
+      "steps": [
+        "Liste as 15 perguntas mais frequentes dos clientes",
+        "Defina o tom da marca em 3 palavras",
+        "Peça as respostas-modelo com o prompt abaixo",
+        "Revise as respostas com casos reais",
+        "Atualize a base todo mês"
+      ],
+      "prompt": "Para estas perguntas frequentes [liste as perguntas], escreva respostas curtas no tom [tom da marca: ex. direto, cordial e bem-humorado]. Cada resposta deve resolver a dúvida e indicar o próximo passo do cliente.",
+      "result": "Biblioteca de respostas pronta para a equipe usar e adaptar — padrão e velocidade no atendimento.",
+      "cta": "Amanhã fechamos a trilha de empreendedores: produtividade de empresa grande com equipe enxuta.",
+      "caption": "Padrão de resposta, velocidade de atendimento. 💬 Ep. 23. #Atendimento #Negócios #MuseAI",
+      "cover": "Balões de conversa + texto “RESPONDA EM SEGUNDOS”"
+    },
+    {
+      "n": 24,
+      "cat": "emp",
+      "level": "Intermediário",
+      "dur": "70s",
+      "title": "Produtividade de empresa grande, equipe enxuta",
+      "hook": "Empresa grande tem um setor para cada tarefa. Você tem você. E agora, tem isto.",
+      "obj": "Mapear as tarefas repetitivas do negócio e desenhar um plano: o que vira rotina automática, o que vira modelo e o que continua manual.",
+      "script": "Eu listo tudo que se repete na minha semana — relatórios, respostas, pesquisas, organizações — e peço ao Muse um plano: o que vira rotina automática, o que vira modelo pronto e o que continua manual. Em uma tarde, o operacional encolhe e sobra tempo para o que faz a empresa crescer: vender e criar.",
+      "steps": [
+        "Liste suas tarefas repetitivas da semana",
+        "Estime o tempo gasto em cada uma",
+        "Peça o plano de otimização com o prompt abaixo",
+        "Implemente uma rotina por vez",
+        "Meça o tempo economizado após 2 semanas"
+      ],
+      "prompt": "Estas são minhas tarefas repetitivas e o tempo de cada uma [liste]. Classifique: o que pode virar rotina automática com você, o que pode virar modelo/prompt reutilizável e o que deve continuar manual. Monte um plano de implementação em 2 semanas.",
+      "result": "Plano prático para reduzir o operacional e recuperar horas toda semana.",
+      "cta": "Fecha a trilha de empreendedores salvando a playlist. Amanhã começa o nível avançado: pesquisa profunda de verdade.",
+      "caption": "Menos operacional, mais estratégia. ⚙️ Ep. 24, fim da trilha de empreendedores. #Produtividade #Negócios #MuseAI",
+      "cover": "Texto “EQUIPE ENXUTA, ENTREGA GRANDE” sobre um painel de tarefas"
+    },
+    {
+      "n": 25,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "80s",
+      "title": "Pesquisa profunda: o modo detetive",
+      "hook": "Pergunta simples, resposta simples. Mas e quando a decisão vale dinheiro de verdade?",
+      "obj": "Conduzir uma pesquisa aprofundada em várias fontes, com verificação cruzada, consensos, divergências e recomendação fundamentada.",
+      "script": "Para decisões sérias, eu não peço “uma resposta” — peço uma investigação. O Muse divide o tema em subperguntas, pesquisa cada uma com fontes, cruza divergências e entrega um relatório com o que é consenso, o que é disputa e o que ninguém sabe ainda. É o nível de pesquisa que antes exigia uma consultoria. Hoje, exige um prompt bem feito.",
+      "steps": [
+        "Formule a decisão, não só a pergunta",
+        "Peça a divisão do tema em subperguntas",
+        "Exija fontes primárias sempre que possível",
+        "Peça as divergências explicitadas, não escondidas",
+        "Leia o relatório e tome a decisão"
+      ],
+      "prompt": "Faça uma pesquisa aprofundada: vale a pena [decisão] para um negócio do meu porte em [contexto]? Divida em subperguntas, pesquise cada uma com fontes datadas, destaque consensos e divergências e feche com uma recomendação fundamentada e seus riscos.",
+      "result": "Relatório estruturado com fontes, divergências e recomendação — base sólida para decisões caras.",
+      "cta": "Salva para a sua próxima decisão grande. Amanhã: conectar todas as suas ferramentas em uma central só.",
+      "caption": "Pesquisa em nível de consultoria, com fontes e divergências na mesa. 🕵️ Ep. 25 — trilha avançada. #Pesquisa #Estratégia #MuseAI",
+      "cover": "Lupa sobre documentos + texto “MODO DETETIVE”"
+    },
+    {
+      "n": 26,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "70s",
+      "title": "Conecte tudo: o Muse como central",
+      "hook": "Um app de cada vez é o passado. O jogo agora é uma IA que enxerga suas ferramentas juntas.",
+      "obj": "Usar os conectores de forma combinada — e-mail, agenda, redes, loja e pagamentos — com perguntas que cruzam ferramentas.",
+      "script": "Gmail, Agenda, Drive, Instagram, sua loja, seus pagamentos: separados, são abas; conectados ao Muse, viram um sistema. Eu pergunto coisas que cruzam ferramentas: “o que eu tenho hoje, o que venceu, o que precisa de mim?” — e ele responde olhando tudo. Conector não é enfeite: é o que transforma chatbot em assistente.",
+      "steps": [
+        "Abra as integrações do Muse",
+        "Conecte uma ferramenta por vez, com calma",
+        "Teste uma pergunta cruzada com o prompt abaixo",
+        "Ajuste as permissões ao seu nível de conforto",
+        "Expanda para as demais ferramentas que você usa"
+      ],
+      "prompt": "Com base no meu e-mail e na minha agenda conectados: o que eu tenho hoje, o que está vencido ou esperando resposta e qual é a única coisa mais importante para resolver primeiro?",
+      "result": "Uma visão unificada do seu dia, montada a partir de várias ferramentas conectadas.",
+      "cta": "Conecta uma ferramenta hoje. Amanhã: criar páginas e ferramentas de verdade, sem programar.",
+      "caption": "Suas ferramentas, uma conversa só. 🔗 Ep. 26. #Integrações #Automação #MuseAI",
+      "cover": "Ícones de ferramentas convergindo + texto “TUDO CONECTADO”"
+    },
+    {
+      "n": 27,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "75s",
+      "title": "Crie páginas e ferramentas interativas",
+      "hook": "E se, em vez de só conversar, a IA construísse a ferramenta que você precisa?",
+      "obj": "Pedir ao Muse páginas web funcionais — calculadoras, páginas de apresentação, painéis — e usá-las com clientes e audiência.",
+      "script": "Eu descrevo o que preciso — uma calculadora de preços, uma página de apresentação, um painel de acompanhamento — e o Muse constrói uma página interativa de verdade, que eu abro, uso e compartilho. Sem programar. Para criador e empreendedor, isso é superpoder: protótipo em minutos, ideia testada no mesmo dia.",
+      "steps": [
+        "Descreva a ferramenta e quem vai usá-la",
+        "Liste os campos de entrada e o resultado esperado",
+        "Peça a construção com o prompt abaixo",
+        "Teste a página e peça os ajustes",
+        "Compartilhe com sua audiência ou equipe"
+      ],
+      "prompt": "Crie uma página interativa: uma calculadora onde o cliente informa [entradas] e recebe [resultado], com visual limpo, botão para falar comigo no WhatsApp e espaço para meus contatos. Explique como eu uso e compartilho a página.",
+      "result": "Uma página funcional pronta para usar e compartilhar — da conversa direto para a ferramenta.",
+      "cta": "Comenta que ferramenta você criaria. Amanhã: imagens e vídeos com direção de arte.",
+      "caption": "Da conversa à ferramenta pronta. 🛠️ Ep. 27. #Ferramentas #NoCode #MuseAI",
+      "cover": "Tela de página sendo montada + texto “ELE CONSTRÓI PARA VOCÊ”"
+    },
+    {
+      "n": 28,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "70s",
+      "title": "Imagens e vídeos com direção de arte",
+      "hook": "Gerar imagem qualquer um gera. Gerar com direção de arte é outra conversa.",
+      "obj": "Gerar mídia com briefing visual completo — meio, composição, paleta, luz e uso — mantendo consistência com a identidade da marca.",
+      "script": "Quando peço uma imagem ou vídeo ao Muse, eu não digo “faz uma imagem bonita”. Eu passo briefing: meio, composição, paleta, luz, referência de estilo — como eu faria com qualquer artista. O resultado vem consistente, usável em capa, anúncio e conteúdo. IA generativa boa não é sorte: é direção.",
+      "steps": [
+        "Defina onde a mídia será usada (capa, anúncio, post)",
+        "Escreva o briefing visual completo",
+        "Gere e selecione a melhor versão",
+        "Peça variações mantendo o mesmo estilo",
+        "Repita o padrão para criar consistência de marca"
+      ],
+      "prompt": "Crie uma imagem para capa de Reels sobre [tema]: estilo ilustração editorial, composição vertical com espaço para o título no topo, paleta [suas cores], luz dramática, sem texto na imagem. Depois, gere 2 variações mantendo o mesmo estilo.",
+      "result": "Imagens consistentes com a sua identidade, prontas para capa e conteúdo — não arquivos aleatórios.",
+      "cta": "Amanhã: combinar o Muse com outras IAs no mesmo projeto, como os profissionais fazem.",
+      "caption": "Briefing bom = imagem boa. 🎨 Ep. 28. #Design #IAGenerativa #MuseAI",
+      "cover": "Prancheta de direção de arte + texto “DIREÇÃO DE ARTE EM IA”"
+    },
+    {
+      "n": 29,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "80s",
+      "title": "Muse + outras IAs: o workflow híbrido",
+      "hook": "A pergunta não é “qual IA é melhor”. É “qual IA faz cada etapa melhor”.",
+      "obj": "Montar um pipeline profissional em que o Muse pesquisa, estrutura e roteiriza, e as etapas de execução vão para as ferramentas certas (edição, Remotion, Blender).",
+      "script": "No meu fluxo de motion design, cada ferramenta tem um papel: o Muse pesquisa, estrutura e roteiriza; a edição ganha vida no After Effects e no Remotion; o 3D, no Blender. Quem vence não é a ferramenta — é o processo. Monte seu pipeline: uma IA para pensar, outras para executar, você para dirigir. É assim que profissional trabalha hoje.",
+      "steps": [
+        "Mapeie as etapas do seu projeto do início ao fim",
+        "Atribua a melhor ferramenta para cada etapa",
+        "Use o Muse como camada de pesquisa e roteiro",
+        "Padronize os prompts de passagem entre as etapas",
+        "Documente o pipeline para repetir nos próximos projetos"
+      ],
+      "prompt": "Vou produzir um vídeo de [tema]. Atue como diretor do projeto: monte o pipeline completo — pesquisa e roteiro com você, o que vai para o After Effects, o que vai para o Remotion e o que vai para o Blender — com entregáveis e ordem de execução.",
+      "result": "Pipeline de produção documentado, etapa por etapa, pronto para executar e repetir.",
+      "cta": "Salva esse mapa. Amanhã: o episódio final — seu sistema operacional pessoal.",
+      "caption": "Não é ferramenta contra ferramenta. É processo. 🧩 Ep. 29. #MotionDesign #Workflow #MuseAI",
+      "cover": "Fluxograma de produção + texto “1 PROJETO, 4 FERRAMENTAS”"
+    },
+    {
+      "n": 30,
+      "cat": "ava",
+      "level": "Avançado",
+      "dur": "85s",
+      "title": "Seu sistema operacional pessoal",
+      "hook": "Depois de 30 vídeos, a verdade é uma só: IA boa não é a que responde — é a que trabalha com você todo dia.",
+      "obj": "Fechar a série integrando tudo: memória configurada, rotinas ativas, ferramentas conectadas e projetos contínuos conduzidos com o Muse.",
+      "script": "Recapitulando a jornada: você aprendeu a pedir, pesquisar com fontes, organizar a rotina, criar conteúdo, vender melhor e automatizar o repetitivo. Agora junta tudo: memória ligada para ele conhecer seu contexto, rotinas rodando, ferramentas conectadas e projetos contínuos. O Muse vira seu sistema operacional pessoal. Obrigado por acompanhar a série — agora é com você: escolhe um vídeo, executa hoje e me marca no resultado.",
+      "steps": [
+        "Revise a memória e o contexto que o Muse tem de você",
+        "Ative as rotinas que mais ajudam na sua semana",
+        "Conecte as ferramentas que ainda faltam",
+        "Escolha um projeto contínuo para conduzir com o Muse",
+        "Revise o sistema uma vez por mês"
+      ],
+      "prompt": "Com base em tudo que você sabe sobre minha rotina e meus projetos: monte meu “sistema operacional pessoal” — rotinas semanais sugeridas, ferramentas que devo manter conectadas e os 3 projetos que você pode me ajudar a conduzir a partir de agora.",
+      "result": "Sistema pessoal configurado: memória, rotinas, conectores e projetos reunidos em um plano só.",
+      "cta": "Maratona a série salva e compartilha com quem precisa. Isso é só o começo.",
+      "caption": "Fim da série, começo do seu sistema. 🏁 30 vídeos, do zero ao avançado. Obrigado por acompanhar — salva a playlist completa! #MuseAI #IA #Produtividade",
+      "cover": "Número 30 em destaque + texto “SEU SISTEMA PESSOAL”"
+    }
+  ],
+  "BOARDS": {
+    "1": {
+      "dir": [
+        "After Effects: tipografia cinética do gancho e a interface flutuando em 3D sobre o quadro 2 (parallax com a câmera).",
+        "Blender: vinheta de abertura da série (1,2s) e end card 3D reutilizados em todos os episódios — grave uma vez, use 30 vezes.",
+        "Gravação de tela real do celular, com destaque animado seguindo o toque. Nada de mockup estático."
+      ],
+      "scenes": [
+        {
+          "t": "0:00–0:03",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Você provavelmente está usando inteligência artificial da maneira errada.”",
+          "quad": "Close no rosto, câmera na altura dos olhos, levemente abaixo do queixo para dar presença",
+          "tela": "Só o rosto — nenhuma interface neste quadro",
+          "texto": "VOCÊ USA IA ERRADO",
+          "anim": "Palavras entram uma a uma com escala + desfoque; push-in rápido de 8%",
+          "trans": "Corte seco na palavra “errada” + zoom punch",
+          "sfx": "Impacto grave + whoosh curto"
+        },
+        {
+          "t": "0:03–0:12",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“A maioria digita uma pergunta solta e acha a resposta fraca.”",
+          "quad": "Rosto em picture-in-picture no canto inferior; tela ocupa 70% do quadro",
+          "tela": "Gravação de tela: pergunta genérica digitada e a resposta fraca chegando",
+          "texto": "PERGUNTA SOLTA = RESPOSTA FRACA",
+          "anim": "Interface flutua em 3D com leve parallax; resposta fraca entra tremendo (shake sutil)",
+          "trans": "Match cut do rosto para a interface ampliada",
+          "sfx": "Digitação + som de “erro” discreto"
+        },
+        {
+          "t": "0:12–0:28",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“O Muse lembra do contexto, pesquisa com fontes e conecta suas ferramentas.”",
+          "quad": "Tela cheia (gravação de tela com zoom cinematográfico por item)",
+          "tela": "Tour rápido: memória → pesquisa com fontes → lista de conectores",
+          "texto": "LEMBRA · PESQUISA · CONECTA",
+          "anim": "Destaque com máscara em cada função, na ordem da fala; zoom contínuo entre telas",
+          "trans": "Zoom contínuo (sem corte) entre os três momentos",
+          "sfx": "Pop sincronizado em cada destaque"
+        },
+        {
+          "t": "0:28–0:45",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“Hoje você cria sua conta e faz a primeira conversa do jeito certo.”",
+          "quad": "Tela principal com o passo a passo; rosto pequeno reagindo no canto",
+          "tela": "Criação da conta e envio do prompt de apresentação do Ep. 1",
+          "texto": "PASSO 1 · CONTA — PASSO 2 · PRIMEIRO PROMPT",
+          "anim": "Cursor com anel de destaque; o prompt é digitado em fonte mono, como código",
+          "trans": "Whip pan entre os passos",
+          "sfx": "Digitação + notificação de envio"
+        },
+        {
+          "t": "0:45–0:55",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Segue o perfil: amanhã eu mostro a fórmula do prompt perfeito.”",
+          "quad": "Plano médio, rosto centralizado, fundo do estúdio visível",
+          "tela": "End card 3D da série sobre o ombro (Blender)",
+          "texto": "EP. 02 AMANHÃ — A FÓRMULA",
+          "anim": "End card entra com profundidade; número do próximo episódio em destaque",
+          "trans": "Fade com profundidade para o end card",
+          "sfx": "Vinheta curta da série (assinatura sonora)"
+        }
+      ]
+    },
+    "2": {
+      "dir": [
+        "Remotion: o comparativo ANTES/DEPOIS e a fórmula C+T+F são componentes programáveis — renderize uma vez e reutilize o padrão nos Eps. 3 e 6.",
+        "After Effects: montagem da fórmula palavra por palavra, sincronizada com os ticks sonoros.",
+        "Mantenha os dois prompts (ruim e bom) na mesma fonte mono do Ep. 1 para criar identidade recorrente."
+      ],
+      "scenes": [
+        {
+          "t": "0:00–0:03",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“A diferença entre uma resposta inútil e uma perfeita são três linhas.”",
+          "quad": "Close, olhar direto para a lente, gesto contando “três” com os dedos",
+          "tela": "Só o rosto",
+          "texto": "3 LINHAS",
+          "anim": "O número “3” entra gigante atrás do ombro e sai com blur",
+          "trans": "Zoom punch no “três”",
+          "sfx": "Impacto + tick de contagem"
+        },
+        {
+          "t": "0:03–0:15",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“Olha esse pedido solto… e olha a resposta que ele gera.”",
+          "quad": "Tela dividida: prompt ruim à esquerda, resposta fraca à direita; rosto no canto",
+          "tela": "Gravação de tela do prompt “me ajuda com um e-mail” e a resposta genérica",
+          "texto": "ANTES",
+          "anim": "Lado “antes” entra dessaturado; X vermelho desenhado à mão sobre a resposta",
+          "trans": "Deslize horizontal para o quadro da fórmula",
+          "sfx": "Som de erro curto"
+        },
+        {
+          "t": "0:15–0:35",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Contexto: quem você é. Tarefa: o que você quer. Formato: como deve vir.”",
+          "quad": "Tela cheia; cada parte da fórmula ocupa o quadro por vez",
+          "tela": "A fórmula sendo montada linha a linha na conversa",
+          "texto": "CONTEXTO + TAREFA + FORMATO",
+          "anim": "Tipografia cinética: cada palavra-chave pousa com escala e leve overshoot",
+          "trans": "Corte no ritmo da fala (um corte por conceito)",
+          "sfx": "Tick metálico a cada palavra-chave"
+        },
+        {
+          "t": "0:35–0:50",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Mesmo pedido, com a fórmula. Olha o nível da resposta.”",
+          "quad": "Tela cheia com zoom no envio e na resposta chegando",
+          "tela": "Prompt do vendedor (Ep. 2) sendo enviado; resposta pronta em 5 linhas",
+          "texto": "DEPOIS",
+          "anim": "Resposta entra com highlight varrendo as linhas; selo “PRONTO P/ ENVIAR”",
+          "trans": "Match cut Antes→Depois na mesma posição de tela",
+          "sfx": "Digitação + sino de acerto"
+        },
+        {
+          "t": "0:50–1:00",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Comenta FÓRMULA — amanhã eu organizo sua semana com ela.”",
+          "quad": "Plano médio, apontando para baixo (área dos comentários)",
+          "tela": "End card da série",
+          "texto": "COMENTA: FÓRMULA",
+          "anim": "Palavra-chave pulsa uma vez; end card em profundidade",
+          "trans": "Fade com profundidade",
+          "sfx": "Vinheta da série"
+        }
+      ]
+    },
+    "3": {
+      "dir": [
+        "Remotion: os blocos da semana e os checklists são gerados por dados (lista de compromissos → blocos) — o mesmo componente serve aos Eps. 8 e 14.",
+        "After Effects: zoom cinematográfico viajando pelos dias da semana e o destaque do Google Agenda conectado.",
+        "Grave a tela em velocidade real e acelere só os trechos de digitação (speed ramp), nunca os resultados."
+      ],
+      "scenes": [
+        {
+          "t": "0:00–0:03",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Me dá dois minutos e eu organizo a sua semana inteira.”",
+          "quad": "Close confiante, relógio de pulso visível no gesto",
+          "tela": "Só o rosto",
+          "texto": "SUA SEMANA EM 2 MIN",
+          "anim": "Contador “2:00” surge e começa a contagem regressiva no canto (fica o vídeo todo)",
+          "trans": "Zoom punch",
+          "sfx": "Impacto + início do tick do relógio"
+        },
+        {
+          "t": "0:03–0:15",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Você joga tudo que tem na semana: trabalho, treino, estudo, família.”",
+          "quad": "Tela cheia; lista sendo colada na conversa",
+          "tela": "Gravação de tela: lista de compromissos colada de uma vez",
+          "texto": "JOGA TUDO AQUI",
+          "anim": "Cada compromisso ganha um chip colorido ao ser citado",
+          "trans": "Corte seco para a montagem dos blocos",
+          "sfx": "Digitação acelerada (speed ramp)"
+        },
+        {
+          "t": "0:15–0:35",
+          "type": "tela",
+          "typeLabel": "TELA · REMOTION",
+          "fala": "“Ele devolve a semana montada em blocos, com pausa de verdade entre as coisas.”",
+          "quad": "Tela cheia; câmera virtual viaja de segunda a domingo",
+          "tela": "Semana montada em blocos de tempo (componente Remotion)",
+          "texto": "BLOCOS, NÃO IMPROVISO",
+          "anim": "Blocos entram em cascata dia a dia; pausas respiram (escala sutil)",
+          "trans": "Zoom contínuo atravessando a semana",
+          "sfx": "Pop em cada bloco que pousa"
+        },
+        {
+          "t": "0:35–0:52",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“E com o Google Agenda conectado, ele usa seus compromissos reais.”",
+          "quad": "Rosto no canto aprovando; tela mostra o checklist do dia",
+          "tela": "Checklist diário gerado + selo “Agenda conectada”",
+          "texto": "CHECKLIST DO DIA ✓",
+          "anim": "Itens do checklist são marcados um a um conforme a fala",
+          "trans": "Whip pan do calendário para o checklist",
+          "sfx": "Check sonoro a cada item"
+        },
+        {
+          "t": "0:52–1:05",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Salva e faz o teste hoje. Amanhã: pesquisar sem cair em resposta inventada.”",
+          "quad": "Plano médio; contador chega a 0:00 ao fundo",
+          "tela": "End card da série",
+          "texto": "SALVA E TESTA HOJE",
+          "anim": "Contador zera com destaque; end card entra em profundidade",
+          "trans": "Fade com profundidade",
+          "sfx": "Sino do contador + vinheta da série"
+        }
+      ]
+    },
+    "4": {
+      "dir": [
+        "After Effects: destaques sobre as fontes e as datas (máscara + seta), e o selo de “verificado” carimbado no quadro 4.",
+        "Gravação de tela precisa mostrar o clique abrindo a fonte de verdade — credibilidade é o tema do vídeo, então nada de simulação.",
+        "Remotion: a tabela comparativa final entra como componente de dados, padrão reutilizável nos Eps. 19 e 25."
+      ],
+      "scenes": [
+        {
+          "t": "0:00–0:03",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“IA que responde sem fonte é só um palpite bem escrito.”",
+          "quad": "Close sério, pausa dramática após “palpite”",
+          "tela": "Só o rosto",
+          "texto": "PALPITE ≠ PESQUISA",
+          "anim": "A palavra “PALPITE” entra riscada; “PESQUISA” pousa por cima",
+          "trans": "Corte seco no risco",
+          "sfx": "Impacto + som de risco/caneta"
+        },
+        {
+          "t": "0:03–0:18",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Eu exijo três coisas: fonte, data e o que é fato ou opinião.”",
+          "quad": "Tela cheia; o prompt sendo digitado com as três exigências",
+          "tela": "Gravação de tela do prompt de pesquisa do Ep. 4",
+          "texto": "FONTE · DATA · FATO × OPINIÃO",
+          "anim": "Cada exigência ganha highlight na ordem da fala",
+          "trans": "Zoom-in progressivo no prompt",
+          "sfx": "Ticks a cada highlight"
+        },
+        {
+          "t": "0:18–0:38",
+          "type": "tela",
+          "typeLabel": "TELA · FONTES",
+          "fala": "“Ele cruza as informações e mostra de onde veio cada afirmação.”",
+          "quad": "Tela cheia alternando resposta e fontes abertas",
+          "tela": "Tabela comparativa + abertura de 2 fontes citadas, com datas em destaque",
+          "texto": "CONFIRA A DATA",
+          "anim": "Setas animadas ligam afirmação → fonte; datas circuladas",
+          "trans": "Match cut afirmação/fonte",
+          "sfx": "Cliques de página + pop nas datas"
+        },
+        {
+          "t": "0:38–0:50",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“No fim, peço o resumo com o nível de confiança. Aí sim, decido.”",
+          "quad": "Rosto no canto, expressão de aprovação; tela com o resumo",
+          "tela": "Resumo final com selo de confiança ao lado de cada conclusão",
+          "texto": "DECIDA COM DADO",
+          "anim": "Selo “VERIFICADO” carimba o resumo",
+          "trans": "Zoom out revelando o rosto",
+          "sfx": "Carimbo + sino curto"
+        },
+        {
+          "t": "0:50–1:00",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Segue a série: amanhã, o Muse vira seu professor particular.”",
+          "quad": "Plano médio, tom leve para fechar",
+          "tela": "End card da série",
+          "texto": "EP. 05 — PROFESSOR NO BOLSO",
+          "anim": "End card em profundidade",
+          "trans": "Fade com profundidade",
+          "sfx": "Vinheta da série"
+        }
+      ]
+    },
+    "5": {
+      "dir": [
+        "Remotion: o plano de 4 semanas e os cards do quiz são componentes de dados — o quiz vira formato recorrente da série (volte a ele nos Eps. de revisão).",
+        "After Effects: correção das respostas com tinta verde/vermelha animada e o placar da sessão.",
+        "Grave a tela respondendo ao quiz de verdade, com uma resposta errada de propósito: o erro corrigido é o momento mais didático do vídeo."
+      ],
+      "scenes": [
+        {
+          "t": "0:00–0:04",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Você não precisa de cursinho para começar. Precisa de plano e de perguntas.”",
+          "quad": "Close direto, tom de quem revela um atalho honesto",
+          "tela": "Só o rosto",
+          "texto": "PROFESSOR NO BOLSO",
+          "anim": "Texto entra palavra por palavra; push-in leve",
+          "trans": "Zoom punch em “perguntas”",
+          "sfx": "Impacto leve + whoosh"
+        },
+        {
+          "t": "0:04–0:20",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Ele monta seu plano de 4 semanas, do seu nível, no seu tempo.”",
+          "quad": "Tela cheia; plano semanal se desenhando",
+          "tela": "Gravação de tela do prompt do Ep. 5 e o plano de Excel em 4 semanas",
+          "texto": "4 SEMANAS · 40 MIN/DIA",
+          "anim": "Semanas entram em cascata; a semana atual ganha destaque âmbar",
+          "trans": "Zoom contínuo pelo plano",
+          "sfx": "Pops em cascata"
+        },
+        {
+          "t": "0:20–0:42",
+          "type": "split",
+          "typeLabel": "ROSTO + TELA",
+          "fala": "“Ele explica simples. Depois, faz perguntas — como um professor de verdade.”",
+          "quad": "Rosto lendo no canto; tela com a explicação e o quiz",
+          "tela": "Explicação de um tópico + card de quiz com a primeira pergunta",
+          "texto": "EXPLICA → PERGUNTA",
+          "anim": "Card do quiz vira (flip 3D) revelando a pergunta",
+          "trans": "Flip 3D para o card de pergunta",
+          "sfx": "Virada de carta + tick"
+        },
+        {
+          "t": "0:42–0:58",
+          "type": "tela",
+          "typeLabel": "TELA · MUSE",
+          "fala": "“Eu respondo — inclusive errado — e ele corrige explicando o porquê.”",
+          "quad": "Tela cheia na correção; rosto some para dar palco ao feedback",
+          "tela": "Resposta errada marcada, correção com explicação e placar da sessão",
+          "texto": "ERRAR AQUI É APRENDER",
+          "anim": "Correção escrita em “tinta” animada; placar sobe ao final",
+          "trans": "Corte seco para o placar",
+          "sfx": "Risco de caneta + sino no acerto final"
+        },
+        {
+          "t": "0:58–1:10",
+          "type": "rosto",
+          "typeLabel": "ROSTO",
+          "fala": "“Comenta o que você quer aprender. Amanhã: os pepinos que você evita, resolvidos.”",
+          "quad": "Plano médio, convite direto à câmera",
+          "tela": "End card da série",
+          "texto": "COMENTA SEU TEMA",
+          "anim": "End card em profundidade; tema do próximo episódio em destaque",
+          "trans": "Fade com profundidade",
+          "sfx": "Vinheta da série"
+        }
+      ]
+    }
+  }
+}

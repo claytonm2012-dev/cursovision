@@ -1,0 +1,620 @@
+{
+  "introducao": [
+    {
+      "tag": "p",
+      "text": "Série educativa · Reels / TikTok / Shorts"
+    },
+    {
+      "tag": "h2",
+      "text": "Dominando o Muse AI em 30 vídeos"
+    },
+    {
+      "tag": "p",
+      "text": "Do primeiro acesso às automações profissionais: um roteiro completo de série para transformar seguidores em usuários — com calendário, roteiros, prompts exatos e storyboards de gravação."
+    },
+    {
+      "tag": "p",
+      "text": "30 vídeos em ordem progressiva"
+    },
+    {
+      "tag": "p",
+      "text": "4 trilhas de público"
+    },
+    {
+      "tag": "p",
+      "text": "9:16 formato vertical"
+    },
+    {
+      "tag": "p",
+      "text": "40–90s duração por episódio"
+    },
+    {
+      "tag": "p",
+      "text": "Motion design premium"
+    },
+    {
+      "tag": "p",
+      "text": "Tipografia cinética"
+    },
+    {
+      "tag": "p",
+      "text": "After Effects · Remotion · Blender"
+    }
+  ],
+  "mapeamento": [
+    {
+      "tag": "p",
+      "text": "01 · Pesquisa e mapeamento"
+    },
+    {
+      "tag": "h2",
+      "text": "O que o Muse realmente faz"
+    },
+    {
+      "tag": "p",
+      "text": "Tudo o que a série ensina parte deste mapa — somente funcionalidades reais da plataforma, sem recurso inventado. É a base de credibilidade dos 30 vídeos."
+    },
+    {
+      "tag": "h3",
+      "text": "Acesso e conta"
+    },
+    {
+      "tag": "p",
+      "text": "O Muse é acessado pelo aplicativo e pelo navegador. O cadastro leva poucos minutos e já libera o plano gratuito:"
+    },
+    {
+      "tag": "li",
+      "text": "Baixe o app ou abra o Muse no navegador"
+    },
+    {
+      "tag": "li",
+      "text": "Crie a conta e confirme o cadastro"
+    },
+    {
+      "tag": "li",
+      "text": "Comece a conversar — sem cartão no plano gratuito"
+    },
+    {
+      "tag": "li",
+      "text": "Suas conversas e contexto ficam salvos na conta"
+    },
+    {
+      "tag": "h3",
+      "text": "Ferramentas principais"
+    },
+    {
+      "tag": "li",
+      "text": "Conversa com memória do seu contexto"
+    },
+    {
+      "tag": "li",
+      "text": "Pesquisa na web com fontes citadas"
+    },
+    {
+      "tag": "li",
+      "text": "Leitura e criação de documentos"
+    },
+    {
+      "tag": "li",
+      "text": "Geração de imagens e vídeos"
+    },
+    {
+      "tag": "li",
+      "text": "Criação de páginas e ferramentas interativas"
+    },
+    {
+      "tag": "li",
+      "text": "Mensagens de voz e lembretes agendados"
+    },
+    {
+      "tag": "h3",
+      "text": "Recursos avançados (pouco conhecidos)"
+    },
+    {
+      "tag": "li",
+      "text": "Memória persistente entre conversas"
+    },
+    {
+      "tag": "li",
+      "text": "Rotinas recorrentes que executam sozinhas"
+    },
+    {
+      "tag": "li",
+      "text": "Perguntas cruzadas entre ferramentas conectadas"
+    },
+    {
+      "tag": "li",
+      "text": "Pesquisa profunda com divergências explicitadas"
+    },
+    {
+      "tag": "li",
+      "text": "Análise de perfis e dados das suas contas"
+    },
+    {
+      "tag": "li",
+      "text": "Construção de páginas funcionais sob demanda"
+    },
+    {
+      "tag": "h3",
+      "text": "Integrações disponíveis"
+    },
+    {
+      "tag": "p",
+      "text": "Conectores que permitem ao Muse agir dentro das suas ferramentas, com sua autorização:"
+    },
+    {
+      "tag": "p",
+      "text": "Gmail"
+    },
+    {
+      "tag": "p",
+      "text": "Google Agenda"
+    },
+    {
+      "tag": "p",
+      "text": "Google Drive"
+    },
+    {
+      "tag": "p",
+      "text": "Google Docs"
+    },
+    {
+      "tag": "p",
+      "text": "Instagram"
+    },
+    {
+      "tag": "p",
+      "text": "Facebook"
+    },
+    {
+      "tag": "p",
+      "text": "Threads"
+    },
+    {
+      "tag": "p",
+      "text": "Messenger"
+    },
+    {
+      "tag": "p",
+      "text": "Spotify"
+    },
+    {
+      "tag": "p",
+      "text": "Shopify"
+    },
+    {
+      "tag": "p",
+      "text": "Stripe"
+    },
+    {
+      "tag": "p",
+      "text": "Ticketmaster"
+    },
+    {
+      "tag": "p",
+      "text": "FlightAware"
+    },
+    {
+      "tag": "p",
+      "text": "Saúde (Apple / Health Connect)"
+    },
+    {
+      "tag": "p",
+      "text": "1Password"
+    },
+    {
+      "tag": "p",
+      "text": "Shop Pay"
+    },
+    {
+      "tag": "h3",
+      "text": "Diferenciais"
+    },
+    {
+      "tag": "li",
+      "text": "Não só conversa: executa tarefas nas suas ferramentas"
+    },
+    {
+      "tag": "li",
+      "text": "Memória de longo prazo sobre você e seus projetos"
+    },
+    {
+      "tag": "li",
+      "text": "Multimodal: texto, imagem, vídeo e voz no mesmo lugar"
+    },
+    {
+      "tag": "li",
+      "text": "Cria artefatos reais — páginas, documentos, mídia"
+    },
+    {
+      "tag": "li",
+      "text": "Pesquisa com fontes verificáveis, não só respostas"
+    },
+    {
+      "tag": "h3",
+      "text": "Limitações honestas"
+    },
+    {
+      "tag": "li",
+      "text": "Plano gratuito tem limite de uso"
+    },
+    {
+      "tag": "li",
+      "text": "Respostas podem errar — confira dados críticos nas fontes"
+    },
+    {
+      "tag": "li",
+      "text": "Algumas ações podem ser restringidas pela plataforma de origem"
+    },
+    {
+      "tag": "li",
+      "text": "Só acessa o que você conectar e autorizar"
+    },
+    {
+      "tag": "li",
+      "text": "Não substitui profissionais regulamentados"
+    },
+    {
+      "tag": "p",
+      "text": "Gratuito"
+    },
+    {
+      "tag": "p",
+      "text": "R$ 0"
+    },
+    {
+      "tag": "p",
+      "text": "Para começar e usar no dia a dia, com limite de uso. É o plano de entrada de toda a trilha iniciante da série."
+    },
+    {
+      "tag": "p",
+      "text": "MAIS COMPLETO P/ CRIADORES"
+    },
+    {
+      "tag": "p",
+      "text": "Power"
+    },
+    {
+      "tag": "p",
+      "text": "R$ 109/mês"
+    },
+    {
+      "tag": "p",
+      "text": "Uso ampliado para quem produz conteúdo e trabalha com o Muse todos os dias."
+    },
+    {
+      "tag": "p",
+      "text": "Maximum"
+    },
+    {
+      "tag": "p",
+      "text": "R$ 539/mês"
+    },
+    {
+      "tag": "p",
+      "text": "Capacidade máxima para uso profissional intenso e projetos contínuos."
+    },
+    {
+      "tag": "p",
+      "text": "Valores conferidos em 06/12/2026. A conta usada nesta produção está atualmente sem assinatura — a série foi desenhada para funcionar a partir do plano gratuito."
+    }
+  ],
+  "calendario": [
+    {
+      "tag": "p",
+      "text": "02 · Calendário completo"
+    },
+    {
+      "tag": "h2",
+      "text": "30 vídeos, do zero ao profissional"
+    },
+    {
+      "tag": "p",
+      "text": "Ordem progressiva em quatro trilhas. Toque em qualquer vídeo para abrir a ficha completa: objetivo, gancho, roteiro da fala, tutorial passo a passo, prompt exato, resultado esperado, CTA, legenda e sugestão de capa."
+    }
+  ],
+  "storyboards": [
+    {
+      "tag": "p",
+      "text": "03 · Storyboards visuais"
+    },
+    {
+      "tag": "h2",
+      "text": "Os 5 primeiros vídeos, quadro a quadro"
+    },
+    {
+      "tag": "p",
+      "text": "Cada quadro é o frame vertical 9:16 como ele deve aparecer na tela — rosto, interface do Muse ou os dois — com tempo, fala, enquadramento, texto de tela, animação, transição e efeito sonoro sincronizado."
+    }
+  ],
+  "identidade": [
+    {
+      "tag": "p",
+      "text": "04 · Identidade audiovisual"
+    },
+    {
+      "tag": "h2",
+      "text": "Motion design premium, sem cara de slide"
+    },
+    {
+      "tag": "p",
+      "text": "A série inteira segue o mesmo sistema visual: tipografia cinética, interfaces flutuantes em 3D, zooms cinematográficos e som sincronizado com cada movimento. Nada de template genérico."
+    },
+    {
+      "tag": "h3",
+      "text": "Paleta da série"
+    },
+    {
+      "tag": "p",
+      "text": "Base escura e tecnológica com um único acento quente — reconhecível no feed em menos de um segundo."
+    },
+    {
+      "tag": "p",
+      "text": "CARVÃO #14161A"
+    },
+    {
+      "tag": "p",
+      "text": "VERMELHÃO #E8490F"
+    },
+    {
+      "tag": "p",
+      "text": "ÂMBAR #E0A83E"
+    },
+    {
+      "tag": "p",
+      "text": "OFF-WHITE #F2F1EC"
+    },
+    {
+      "tag": "p",
+      "text": "Fundo: estúdio escuro + ring light quente"
+    },
+    {
+      "tag": "p",
+      "text": "Destaques sempre na cor de acento"
+    },
+    {
+      "tag": "p",
+      "text": "Uma cor por trilha nos números dos episódios"
+    },
+    {
+      "tag": "h3",
+      "text": "Tipografia"
+    },
+    {
+      "tag": "p",
+      "text": "Archivo Black — ganchos e capas Frases de até 4 palavras, caixa alta, entrada palavra por palavra."
+    },
+    {
+      "tag": "p",
+      "text": "Archivo — textos de tela e legendas Peso 600–800, sempre com sombra ou fundo para leitura no feed."
+    },
+    {
+      "tag": "p",
+      "text": "JetBrains Mono — timecodes, prompts e dados Tudo que é “técnico” (prompt, passo, tempo) aparece em fonte mono, como código."
+    },
+    {
+      "tag": "h3",
+      "text": "Regras de movimento"
+    },
+    {
+      "tag": "li",
+      "text": "Push-in de câmera de ±8% nos ganchos e nas viradas"
+    },
+    {
+      "tag": "li",
+      "text": "Palavras-chave entram com escala + desfoque (tipografia cinética)"
+    },
+    {
+      "tag": "li",
+      "text": "Interfaces do Muse flutuam em 3D sobre o rosto (parallax)"
+    },
+    {
+      "tag": "li",
+      "text": "Transições com profundidade: zoom contínuo, whip pan, match cut"
+    },
+    {
+      "tag": "li",
+      "text": "Destaque interativo segue o dedo/cursor na gravação de tela"
+    },
+    {
+      "tag": "li",
+      "text": "Nenhum quadro parado por mais de 4 segundos"
+    },
+    {
+      "tag": "h3",
+      "text": "Pilha de ferramentas"
+    },
+    {
+      "tag": "li",
+      "text": "After Effects — tipografia cinética, tracking de tela, interfaces flutuantes e destaques"
+    },
+    {
+      "tag": "li",
+      "text": "Remotion — elementos dirigidos por dados: calendários, tabelas, carrosséis animados e comparativos"
+    },
+    {
+      "tag": "li",
+      "text": "Blender — vinheta 3D da série, end card e objetos/interface em 3D com profundidade"
+    },
+    {
+      "tag": "li",
+      "text": "Som — whoosh em toda entrada de texto, pop em destaques, impacto grave nos ganchos; trilha tech discreta sob a fala"
+    },
+    {
+      "tag": "h3",
+      "text": "Padrão de capa (todos os episódios)"
+    },
+    {
+      "tag": "li",
+      "text": "Rosto ocupando ~40% do quadro, expressão forte"
+    },
+    {
+      "tag": "li",
+      "text": "Título de 2–4 palavras em Archivo Black"
+    },
+    {
+      "tag": "li",
+      "text": "Número do episódio no canto, na cor da trilha"
+    },
+    {
+      "tag": "li",
+      "text": "Um elemento da interface do Muse ao fundo, desfocado"
+    },
+    {
+      "tag": "li",
+      "text": "Sem texto miúdo: a capa precisa ler em miniatura"
+    },
+    {
+      "tag": "h3",
+      "text": "Referências de linguagem (sem copiar identidade)"
+    },
+    {
+      "tag": "p",
+      "text": "O ritmo vem dos grandes criadores de tecnologia e IA: abertura direta sem vinheta longa, corte a cada frase, demonstração real na tela em vez de promessa, e um único conceito por vídeo. A identidade — paleta, tipografia e vinheta 3D — é própria da série."
+    }
+  ],
+  "retencao": [
+    {
+      "tag": "p",
+      "text": "05 · Estratégia de retenção"
+    },
+    {
+      "tag": "h2",
+      "text": "Curiosidade com valor real"
+    },
+    {
+      "tag": "p",
+      "text": "Ganchos fortes, promessa cumprida na tela e progressão entre episódios. Nada de promessa falsa de ganho ou recurso que não existe — a autoridade da série vem de demonstrar, não de exagerar."
+    },
+    {
+      "tag": "p",
+      "text": "Fórmula 1 · Erro comum"
+    },
+    {
+      "tag": "p",
+      "text": "“Você provavelmente está usando inteligência artificial da maneira errada.”"
+    },
+    {
+      "tag": "p",
+      "text": "Abre a série (Ep. 1) e volta em variações nos Eps. 2 e 4. Funciona porque ataca um comportamento, não a pessoa — e a correção é demonstrada na hora."
+    },
+    {
+      "tag": "p",
+      "text": "Fórmula 2 · Economia de tempo"
+    },
+    {
+      "tag": "p",
+      "text": "“Essa inteligência artificial pode economizar horas do seu trabalho.”"
+    },
+    {
+      "tag": "p",
+      "text": "Usada nos Eps. 3, 7, 8 e 24 sempre com a economia mostrada em tela (antes/depois com tempo). Sem número inventado: o relógio do vídeo é a prova."
+    },
+    {
+      "tag": "p",
+      "text": "Fórmula 3 · Identidade do público"
+    },
+    {
+      "tag": "p",
+      "text": "“Se você é empreendedor, precisa conhecer esta função.”"
+    },
+    {
+      "tag": "p",
+      "text": "Chama a trilha pelo nome (Eps. 17–24 e criadores nos Eps. 9–16). Quem é do público para o dedo; quem não é, entende que a série tem trilhas e procura a sua."
+    },
+    {
+      "tag": "p",
+      "text": "Fórmula 4 · Demonstração"
+    },
+    {
+      "tag": "p",
+      "text": "“Veja como encontrar ideias de conteúdo utilizando inteligência artificial.”"
+    },
+    {
+      "tag": "p",
+      "text": "Promessa + demonstração imediata (Eps. 9, 12, 13, 14). O “veja” obriga a mostrar a tela nos primeiros 10 segundos — e a tela segura a retenção."
+    },
+    {
+      "tag": "p",
+      "text": "Fórmula 5 · Porta de entrada"
+    },
+    {
+      "tag": "p",
+      "text": "“Vou mostrar como utilizar essa ferramenta mesmo começando do zero.”"
+    },
+    {
+      "tag": "p",
+      "text": "Remove o medo de quem nunca usou (Eps. 1, 5 e 30). Cada vídeo da trilha iniciante termina apontando o próximo passo, criando maratona."
+    },
+    {
+      "tag": "p",
+      "text": "Estrutura de retenção · todos os episódios"
+    },
+    {
+      "tag": "p",
+      "text": "3s de gancho · 15s de contexto · entrega na tela · CTA que abre o próximo vídeo"
+    },
+    {
+      "tag": "p",
+      "text": "O CTA nunca é genérico: ele nomeia o próximo episódio (“amanhã eu mostro…”), e cada legenda reforça salvar a playlist. Métricas que mandam: retenção nos 3 primeiros segundos, salvamentos e comentários com a palavra-chave do CTA."
+    },
+    {
+      "tag": "h3",
+      "text": "Cadência de publicação — 1 vídeo por dia útil, 6 semanas"
+    },
+    {
+      "tag": "h3",
+      "text": "Semanas 1–2"
+    },
+    {
+      "tag": "p",
+      "text": "Eps. 1–8 · Trilha iniciante. Objetivo: base ampla, comentários de quem está começando e muitos salvamentos."
+    },
+    {
+      "tag": "h3",
+      "text": "Semanas 3–4"
+    },
+    {
+      "tag": "p",
+      "text": "Eps. 9–16 · Criadores. Objetivo: compartilhamentos entre criadores e autoridade no nicho de conteúdo."
+    },
+    {
+      "tag": "h3",
+      "text": "Semanas 4–5"
+    },
+    {
+      "tag": "p",
+      "text": "Eps. 17–24 · Empreendedores. Objetivo: público de maior valor — donos de negócio que viram alunos e clientes."
+    },
+    {
+      "tag": "h3",
+      "text": "Semana 6"
+    },
+    {
+      "tag": "p",
+      "text": "Eps. 25–30 · Avançados. Objetivo: posicionamento premium e o episódio final como peça de maratona da série inteira."
+    },
+    {
+      "tag": "h3",
+      "text": "Entre episódios"
+    },
+    {
+      "tag": "p",
+      "text": "Stories de bastidores da gravação e enquetes com a palavra-chave do CTA do dia — aquece o algoritmo e a comunidade."
+    },
+    {
+      "tag": "h3",
+      "text": "Revisão semanal"
+    },
+    {
+      "tag": "p",
+      "text": "Toda sexta: comparar retenção e salvamentos da semana e ajustar o gancho dos próximos roteiros antes de gravar."
+    }
+  ],
+  "fonte": [
+    {
+      "tag": "p",
+      "text": "Série Muse AI — 30 vídeos. Calendário, roteiros, prompts e storyboards prontos para produção. Funcionalidades descritas conforme o mapeamento da plataforma; preços de planos conferidos em 06/12/2026."
+    }
+  ]
+}

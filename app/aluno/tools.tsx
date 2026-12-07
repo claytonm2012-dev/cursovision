@@ -4,18 +4,43 @@ import type {FormEvent} from "react";
 import {useRouter} from "next/navigation";
 import {Field,Notice,api} from "../forms";
 
-export function LessonActions({courseId,lessonId,done,favorite}:{courseId:string;lessonId:string;done:boolean;favorite:boolean}){
+export function CopyPrompt({text}:{text:string}){
+  const [status,setStatus]=useState("");
+  async function copy(){
+    try{await navigator.clipboard.writeText(text);setStatus("Prompt copiado.")}
+    catch{
+      const field=document.createElement("textarea");
+      field.value=text;
+      field.readOnly=true;
+      field.style.cssText="position:fixed;top:0;left:0;opacity:0;font-size:16px";
+      const focus=document.activeElement;
+      document.body.appendChild(field);
+      field.select();
+      field.setSelectionRange(0,text.length);
+      try{setStatus(document.execCommand("copy")?"Prompt copiado.":"Selecione o texto para copiar.")}
+      catch{setStatus("Selecione o texto para copiar.")}
+      finally{field.remove();if(focus instanceof HTMLElement)focus.focus()}
+    }
+  }
+  return <div className="row"><button className="button outline mini" onClick={copy}>Copiar prompt</button><span role="status">{status}</span></div>;
+}
+
+export function LessonActions({courseId,lessonId,done,favorite,hasVideo=true,embed,external=false}:{courseId:string;lessonId:string;done:boolean;favorite:boolean;hasVideo?:boolean;embed?:string;external?:boolean}){
   const router=useRouter();
   const [message,setMessage]=useState("");
   const [busy,setBusy]=useState(false);
   const tracked=useRef(false);
+  const videoUrl="/api/video?course="+courseId+"&id="+lessonId;
   async function update(value:{done?:boolean;favorite?:boolean},refresh=true){
     setMessage("");if(refresh)setBusy(true);
     try{await api("progress",{courseId,lessonId,...value});if(refresh)router.refresh()}
     catch(error){setMessage((error as Error).message)}
     finally{if(refresh)setBusy(false)}
   }
-  return <><video className="player" aria-label="Vídeo da aula" controls playsInline preload="metadata" src={"/api/video?course="+courseId+"&id="+lessonId} onPlay={()=>{if(!tracked.current){tracked.current=true;void update({},false)}}}/>
+  return <>{!hasVideo?<div className="muse-video-pending" role="status"><strong>Vídeo em breve</strong><p>A gravação será adicionada a esta aula.</p></div>:
+    embed?<iframe className="player muse-embed" title="Vídeo da aula" src={embed} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen/>:
+    <video className="player" aria-label="Vídeo da aula" controls playsInline preload="metadata" src={videoUrl} onPlay={()=>{if(!tracked.current){tracked.current=true;void update({},false)}}}/>}
+  {external&&<p><a href={videoUrl} target="_blank" rel="noreferrer">Abrir vídeo no provedor</a></p>}
   <div className="row"><button disabled={busy} className="button mini" onClick={()=>update({done:!done})}>{done?"Marcar como pendente":"Concluir aula"}</button><button disabled={busy} className="button outline mini" onClick={()=>update({favorite:!favorite})}>{favorite?"Remover dos favoritos":"Salvar nos favoritos"}</button></div><Notice message={message} error/></>;
 }
 export function Profile({name,email}:{name:string;email:string}){

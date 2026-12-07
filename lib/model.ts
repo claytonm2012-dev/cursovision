@@ -1,9 +1,14 @@
-export type Lesson = {id:string; title:string; description:string; video:string; published:boolean};
+export const museId = "muse-ai";
+export type MuseLesson = {
+  episode?:number; category:string; level:string; duration:string; steps:string[];
+  prompts:string[]; example:string; comingSoon:boolean; reviewed:boolean;
+};
+export type Lesson = {id:string; title:string; description:string; video:string; published:boolean; muse?:MuseLesson};
 export type Module = {id:string; title:string; published:boolean; lessons:Lesson[]};
-export type Material = {id:string; title:string; kind:"material"|"bônus"|"prompt"|"3D"; source:string; published:boolean};
+export type Material = {id:string; title:string; kind:"material"|"bônus"|"prompt"|"3D"; source:string; published:boolean; lessonId?:string};
 export type Course = {
   id:string; title:string; description:string; published:boolean; price:number; promo:number; promoFrom:string; promoUntil:string; installments:number;
-  conditions:string; cancellation:string; certificate:boolean; modules:Module[]; materials:Material[];
+  conditions:string; cancellation:string; certificate:boolean; modules:Module[]; materials:Material[]; revision?:number;
 };
 export type Site = {headline:string; subtitle:string; support:string; original:string; edited:string; faq:{question:string;answer:string}[]; testimonials:{name:string;quote:string}[]};
 export const defaultSite:Site={
@@ -50,13 +55,28 @@ export type Coupon={id:string;percent:number;expires:string;active:boolean};
 export type Audit={id:string;actor:string;action:string;subject:string;created:string};
 export const brl=(value:number)=>new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(value/100);
 export function available(course:Course){
-  return course.modules.filter(m=>m.published&&m.lessons.some(l=>l.published&&l.video))
-    .map(m=>({...m,lessons:m.lessons.filter(l=>l.published&&l.video)}));
+  if(course.id===museId&&!course.published)return [];
+  return course.modules.filter(m=>m.published)
+    .map(m=>({...m,lessons:m.lessons.filter(l=>lessonReady(course.id,l))}))
+    .filter(m=>m.lessons.length>0);
+}
+export function lessonReady(courseId:string,lesson:Lesson){
+  return lesson.published&&(courseId===museId
+    ? !!lesson.muse?.reviewed&&(!!lesson.video||lesson.muse.comingSoon)
+    : !!lesson.video);
+}
+export function visibleMaterials(course:Course){
+  const lessons=available(course).flatMap(module=>module.lessons);
+  return course.materials.filter(m=>m.published&&m.source&&
+    (course.id!==museId||course.published)&&
+    (!m.lessonId||lessons.some(l=>l.id===m.lessonId)));
 }
 export function price(course:Course,now=Date.now()){
   return course.promo>0&&course.promo<course.price&&(!course.promoFrom||Date.parse(course.promoFrom)<=now)&&
     (!course.promoUntil||Date.parse(course.promoUntil)>now)?course.promo:course.price;
 }
 export function purchasable(course:Course){
-  return course.published&&price(course)>0&&available(course).length>0&&!!course.conditions.trim()&&!!course.cancellation.trim();
+  const modules=available(course);
+  const ready=course.id===museId?modules.some(module=>module.lessons.some(lesson=>lesson.video)):modules.length>0;
+  return course.published&&price(course)>0&&ready&&!!course.conditions.trim()&&!!course.cancellation.trim();
 }
