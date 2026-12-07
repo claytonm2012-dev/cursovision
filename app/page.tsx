@@ -1,4 +1,5 @@
 import {readCatalog} from "../lib/store";
+import {defaultCourse,defaultSite} from "../lib/model";
 import {museId} from "../lib/muse/catalog";
 import {FormationCatalog,MuseFormation,MuseHero,MuseQuestions} from "./muse-home";
 import TrilhaBackground from "./trilha-background";
@@ -11,7 +12,9 @@ export const metadata={
 };
 
 export default async function Home(){
-  const {site,courses}=await readCatalog();
+  const {site,courses}=process.env.VERCEL&&!process.env.FIREBASE_SERVICE_ACCOUNT
+    ? {site:defaultSite,courses:[defaultCourse]}
+    : await readCatalog();
   const muse=courses.find(course=>course.id===museId);
   return <div className="sales-page">
     <TrilhaBackground/>
