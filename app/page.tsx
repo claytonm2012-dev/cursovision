@@ -6,6 +6,7 @@ import TrilhaBackground from "./trilha-background";
 import "./muse-home.css";
 
 export const dynamic="force-dynamic";
+const studentAnnouncement="Atualmente, são mais de 1.300 alunos";
 export const metadata={
   title:"Muse AI",
   description:"Conheça a formação Muse AI da Vision Code Academy. Aprenda a aplicar inteligência artificial na rotina, na criação de conteúdo e nos negócios.",
@@ -18,6 +19,13 @@ export default async function Home(){
   const muse=courses.find(course=>course.id===museId);
   return <div className="sales-page">
     <TrilhaBackground/>
+    <div className="stripe student-announcement" role="marquee" aria-label={studentAnnouncement}>
+      <div className="stripe-track" aria-hidden="true">
+        {[0,1].map(group=><div className="stripe-group" key={group}>
+          {Array.from({length:8},(_,index)=><span key={index}><b>✦</b>{studentAnnouncement}</span>)}
+        </div>)}
+      </div>
+    </div>
     <MuseHero course={muse}/>
     <MuseFormation course={muse}/>
     <section id="duvidas" className="section faq"><div className="shell split"><h2>Dúvidas <em>frequentes.</em></h2><div>

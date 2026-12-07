@@ -103,3 +103,5 @@
   .muse-mast-stage{transform:none;transition:none}
   .muse-mast-stage img,.muse-enter,.muse-mast-copy,.muse-mast-copy h1 em{animation:none}
 }
+.student-announcement{z-index:1;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){.student-announcement .stripe-group span+span{display:none}}
